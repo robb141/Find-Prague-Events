@@ -1,1562 +1,6 @@
 window.CATEGORIES = ["Concerts", "Exhibitions", "Fairs & Expos", "Festivals", "Food Events", "GoOut", "IT & Tech", "Markets", "Open Days", "Sports", "Theatre", "Things to do"];
 window.EVENTS = [
   {
-    "id": "goout-prague-events-harry-potter-the-exhibition-2026-12-25-1200",
-    "title": "Harry Potter: The Exhibition",
-    "category": "GoOut",
-    "district": "Prague",
-    "venue": "PVA Expo Prague Letnany",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 58,
-    "english": true,
-    "color": "#7246a8",
-    "tags": [
-      "GoOut"
-    ],
-    "description": "Wands ready—Harry Potter: The Exhibition is coming to Prague! Harry Potter™: The Exhibition is a groundbreaking touring experience that celebrates the magical world of Harry Potter™ and beyond. Through immersive storytelling, cutting-edge t",
-    "source": "GoOut Prague events",
-    "sourceUrl": "https://goout.net/en/harry-potter-the-exhibition/szkfcjy/",
-    "imageUrl": "https://goout.net/i/139/1395788-383.jpg"
-  },
-  {
-    "id": "goout-prague-events-signal-space-digital-art-gallery-museum-2026-12-25-1200",
-    "title": "Signal Space: Digital Art Gallery & Museum",
-    "category": "GoOut",
-    "district": "Prague",
-    "venue": "Signal Space",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 63,
-    "english": true,
-    "color": "#33794c",
-    "tags": [
-      "GoOut"
-    ],
-    "description": "**Step inside the art.** Signal Space is Prague’s largest digital art gallery, created by the team behind *Signal Festival* — Prague’s internationally known festival of digital and creative culture, attracting around 500,000 visitors every ",
-    "source": "GoOut Prague events",
-    "sourceUrl": "https://goout.net/en/signal-space-digital-art-gallery-and-museum/szrnsly/",
-    "imageUrl": "https://goout.net/i/140/1403290-383.jpg"
-  },
-  {
-    "id": "goout-prague-events-lumia-gallery-2026-12-25-1200",
-    "title": "Lumia Gallery",
-    "category": "GoOut",
-    "district": "Prague",
-    "venue": "Galerie audiovizuálního umění",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 68,
-    "english": true,
-    "color": "#007f7a",
-    "tags": [
-      "GoOut"
-    ],
-    "description": "*Akce Lumia Gallery: LOADED_03: Opening nové části + Makoto Inoue je součástí standardního vstupu do galerie.* **Lumia Gallery: Boundless imagination in light.** At Celetná 15, just a few steps from Old Town Square, a gallery hidden behind ",
-    "source": "GoOut Prague events",
-    "sourceUrl": "https://goout.net/en/lumia-gallery/szakohy/",
-    "imageUrl": "https://goout.net/i/136/1361540-383.jpg"
-  },
-  {
-    "id": "goout-prague-events-mikulas-medek-jan-koblasa-zakazu-navzdory-2026-12-25-1200",
-    "title": "Mikuláš Medek, Jan Koblasa: Zákazu navzdory",
-    "category": "GoOut",
-    "district": "Prague",
-    "venue": "Museum Kampa",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 83,
-    "english": true,
-    "color": "#4b7b8a",
-    "tags": [
-      "GoOut"
-    ],
-    "description": "Event listed by GoOut. Open the source page for tickets, venue details, and current availability.",
-    "source": "GoOut Prague events",
-    "sourceUrl": "https://goout.net/en/mikulas-medek-jan-koblasa-zakazu-navzdory/szjrcny/",
-    "imageUrl": "https://goout.net/i/140/1406582-383.jpg"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-tyden-sportu-zdarma-v-praze-2026-vyberte-si-nabidky-tradicnich-sportu-i-mene-obvyklych-2026-12-25-1200",
-    "title": "Týden sportu zdarma v Praze 2026 – vyberte si nabídky tradičních sportů i méně obvyklých",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 56,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "V posledním kalendářním týdnu roku, od 25. prosince do 31. prosince 2026, zdarma otevírá dveře řada pražských sportovišť. Využít můžete pestrou nabídku sportů od plavání, bruslení, lezení po spinning, squash, softball, florbal, tenis, jízdu",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/tyden-sportu-zdarma-v-praze",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/64/64e9abea-9088-413d-b63d-c02703c35d28.webp?v=20261209152342"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-pulnocni-mse-a-vanoce-v-katedrale-sv-vita-na-prazskem-hrade-2026-2026-12-25-1200",
-    "title": "Půlnoční mše a Vánoce v katedrále sv. Víta na Pražském hradě 2026",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 61,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Půlnoční mše svatá rozezní katedrálu sv. Víta o půlnoci z 24. na 25. prosince. Celebruje Mons. Stanislav Přibyl, arcibiskup pražský.",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/pulnocni-mse-v-katedrale-sv-vita-na-prazskem-hrad",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/3a/3a680600-1482-439b-835c-d65b16b8669d.webp?v=20261130200350"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-betlemy-2026-kostel-sv-terezie-od-ditete-jezise-v-kobylisich-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel sv. Terezie od Dítěte Ježíše v Kobylisích",
-    "category": "Things to do",
-    "district": "Praha 8, Praha",
-    "venue": "Praha 8, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 66,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Kromě klasického betléma s dřevěnými figurkami je specialitou našeho kostela korálkový betlém. Je to originální dílo farníka pana Jiřího Janáka. Má mnoho zvláštností. Koledníci jsou stylizováni do českých a moravských krojů (vše z korálků).",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-terezie-od-ditete-jezise-v-kobyl",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/b5/b509b02c-332f-4def-9c58-d00507fcc7c5.webp?v=20261124134134"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-vanocni-svatky-v-tropickem-skleniku-fata-morgana-v-troji-2026-12-25-1200",
-    "title": "Vánoční svátky v tropickém skleníku Fata Morgana v Troji",
-    "category": "Things to do",
-    "district": "Praha 7, Praha",
-    "venue": "Praha 7, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 71,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Výlet tropickou přírodou je snem, který si lze v Troji splnit i na Vánoce. Pozoruhodné tvary rostlin, roztodivné barvy a zajímavé struktury porostu se neustále mění; rozkvétají rozmanité typy květů, a dokonce přibývají i nové druhy rostlin.",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-svatky-v-tropickem-raji-skleniku-fata-morg",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/f6/f6748154-b224-4a1c-9a42-22179dd5bd1a.webp?v=20261111100939"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-loretanske-vanocni-vytrubovani-s-koncertem-zvonohry-2026-12-25-1200",
-    "title": "Loretánské vánoční vytrubování s koncertem zvonohry",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 76,
-    "english": false,
-    "color": "#c8941d",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Přijďte večer o Slavnosti Narození Páně na Loretánské náměstí nasát tu pravou vánoční atmosféru – takovou vánoční muziku jinde neuslyšíte!",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/varhany-prazske-lorety",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/6f/6fa83067-9537-4d0a-aa1e-b7930470afaf.webp?v=20261225012657"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-betlemy-2026-kostel-sv-jakuba-starsiho-v-kunraticich-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Jakuba Staršího v Kunraticích",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 81,
-    "english": false,
-    "color": "#4b7b8a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Sádrový betlém pochází z konce 19. století. Byl vyroben v dílně firmy B. Müllera. Restaurátorské práce v roce 2000 provedl Karel Hasse.",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-jakuba-starsiho",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/5c/5c534d9b-cb33-4ca3-aa58-2b9d5f40371a.webp?v=20261224060834"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-elena-sonenshine-christmas-quartet-video-2026-12-25-1200",
-    "title": "Elena Sonenshine Christmas Quartet Video",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 86,
-    "english": false,
-    "color": "#d63f2e",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Vánoční koncert přední české jazzové zpěvačky nabídne kouzelný večer plný swingujícího jazzu, sváteční nálady a příjemně poklidné atmosféry.",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/elena-sonenshine-jocose-jazz-2",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/43/434c7bf6-7802-422b-bc3b-097f7be092b3.webp?v=20261224024905"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-betlemy-2026-kostel-sv-alzbety-durynske-v-praze-kbelich-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Alžběty Durynské v Praze-Kbelích",
-    "category": "Things to do",
-    "district": "Praha 9, Praha",
-    "venue": "Praha 9, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 59,
-    "english": false,
-    "color": "#344b77",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "O vánočních svátcích se můžete přijít podívat na betlém do kostela Alžběty Durynské v Praze-Kbelích.",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-alzbety-durynske-v-praze-kbelich",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/48/4832030e-f252-4b01-8007-ae8a8c070395.webp?v=20261223170329"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-marta-klouckova-david-doruzka-video-2026-12-25-1200",
-    "title": "Marta Kloučková & David Dorůžka Video",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 64,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Zpěvačka a kytarista, oba skladatelé a nepřehlédnutelné osobnosti české jazzové scény, se setkávají na koncertě složeném z jejich autorské tvorby a oblíbených písní převážně ze 60. let.",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/marta-klouckova-david-doruzka",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/8b/8b9d6d77-94a7-4068-aa19-489c58122339.webp?v=20261219145331"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-laco-deczi-new-york-celula-video-2026-12-25-1200",
-    "title": "Laco Deczi & New York Celula Video",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 69,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Legendární trumpetista, žijící již mnoho let v USA, přijíždí opět do České republiky a jednou ze zastávek jeho turné bude také Jazz Dock!",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/laco-deczi-new-york-celula-5",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/62/623bf924-623a-49e2-8e22-d531932cdaf0.webp?v=20261219145313"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-vanoce-v-divadle-minor-2026-12-25-1200",
-    "title": "Vánoce v divadle Minor",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 74,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Aneb příběh o narození pro diváky od 7 let.",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/vanoce-v-divadle-minor",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/65/65f8cc71-e84a-4b16-ae46-9cb16f790c1c.webp?v=20261216030531"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-1-lety-ke-hvezdam-fantasticky-vesmirny-porad-stefanikovy-hvezdarny-2026-12-25-1200",
-    "title": "Lety ke hvězdám – fantastický vesmírný pořad Štefánikovy hvězdárny",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 79,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Fantastický výlet začíná na planetě Zemi, odkud bude startovat kosmická raketa, ve které děti navštíví nejen všechny planety Sluneční soustavy, ale i objekty vzdáleného vesmíru.",
-    "source": "Kudy z nudy Prague page 1",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/show-s-kapalnym-dusikem-na-stefanikove-hvezdar-1",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/5c/5c938a8b-1c28-4eb7-ba8c-b7ee0e52be60.webp?v=20261213142201"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-pochod-mezi-rybou-a-ptakem-2026-2026-12-25-1200",
-    "title": "Pochod Mezi rybou a ptákem 2026",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 56,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Tradiční turistický pochod KČT Trilobitu Barrandov na První svátek vánoční.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/mezi-rybou-a-ptakem",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/90/90547bc6-9bb8-4cc3-9fb0-d11c1f4e4ed9.webp?v=20261212113941"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-vanocni-menu-u-mateje-kotrby-2026-12-25-1200",
-    "title": "Vánoční menu U Matěje Kotrby",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 61,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Od 24. prosince 2026 do vyprodání nabízí restaurace U Matěje Kotrby v Praze 1 vánoční menu: krémovou rybí polévku se smaženým žloutkem, hranolky z kapra s vlažným bramborovým salátem a citronovou omáčkou a teplou vánočku s vaječným likérem ",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-menu-u-mateje-kotrby",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/c6/c69fb5a1-4a7c-4053-b87f-33547d8536e9.webp?v=20261210044734"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kostel-svate-rodiny-v-repich-v-praze-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel Svaté Rodiny v Řepích v Praze",
-    "category": "Things to do",
-    "district": "Praha 17, Praha",
-    "venue": "Praha 17, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 66,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Již na první pohled jsou patrny znaky řezbářské práce Františka Vratislava Buka (1855–1927). Betlém pochází z počátku 20. století. Začátek stavění betléma je zde spojen s obnovením tohoto kostela kolem roku 2000.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-svate-rodiny-v-repich",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/19/190995cd-9a08-430f-9d3b-fac05a48bcf8.webp?v=20261209034052"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-vystava-betlemu-v-radotine-2026-12-25-1200",
-    "title": "Výstava betlémů v Radotíně",
-    "category": "Things to do",
-    "district": "Praha 5, Praha",
-    "venue": "Praha 5, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 71,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Výstava českých i zahraničních betlémů v kostele sv. Petra a Pavla v pražském Radotíně.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/vystava-betlemu-1-1",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/c0/c0918faf-4b1e-4613-b7f0-4d0a55ecd480.webp?v=20261207154254"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-zivy-betlem-u-lorety-v-praze-2026-2026-12-25-1200",
-    "title": "Živý Betlém u Lorety v Praze 2026",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 76,
-    "english": false,
-    "color": "#c8941d",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Příběh starý 2000 let znovu ožívá na balustrádě pražské Lorety za zvuků zvonkohry. V 15:00 se sejdou k jeslím pasáčci, děvečky i Tři králové. Akce se koná před pražskou Loretou.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/zivy-betlem-u-lorety",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/ba/baba29bb-f195-4ef6-bdc5-78de6eac3504.webp?v=20261205150029"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-bazilika-sv-ludmily-na-namesti-miru-v-praze-2026-12-25-1200",
-    "title": "Betlémy 2026 – bazilika sv. Ludmily na náměstí Míru v Praze",
-    "category": "Things to do",
-    "district": "Praha 2, Praha",
-    "venue": "Praha 2, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 81,
-    "english": false,
-    "color": "#4b7b8a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Jesle jsou souborem prací dvou významných českých uměleckých dílen. Základ betléma tvoří sestava hlavních kostelních figur, stáje a pozadí. Vystaveny budou od 25. 12. 2026 až do 2. 2. 2027.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-bazilika-sv-ludmily-na-namesti-miru-v-praz",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/da/dafaa6a4-beab-45e1-9f7c-65886c9c2f26.webp?v=20261204072735"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-vanocni-degustacni-menu-na-bozi-hod-vanocni-v-alchymist-restaurant-2026-12-25-1200",
-    "title": "Vánoční degustační menu na Boží hod vánoční v Alchymist Restaurant",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 86,
-    "english": false,
-    "color": "#d63f2e",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Srdečně zveme do restaurace Alchymist Restaurant na vánoční degustační menu připravené naším šéfkuchařem Pavlem Sapíkem, které Vám přinese nezapomenutelný večer plný prvotřídní gastronomie, svátečních melodií a nadčasové vánoční elegance.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-degustacni-menu-na-bozi-hod-vanocni",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/c5/c5dcf3a8-c6c4-473e-ac3d-38ff00047fba.webp?v=20261203145602"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kostel-panny-marie-vitezne-na-bile-hore-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel Panny Marie Vítězné na Bílé Hoře",
-    "category": "Things to do",
-    "district": "Praha 17, Praha",
-    "venue": "Praha 17, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 59,
-    "english": false,
-    "color": "#344b77",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém s malými figurkami a zbořeništěm pod vysokou skálou s pěkně provedeným městem, je lidovou prací, pravděpodobně z Příbramska.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-panny-marie-vitezne-na-bile-hore",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/69/693a6f7a-557c-4bbd-a6c2-d125f2e9094e.webp?v=20261201105921"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kostel-sv-josefa-na-novem-meste-v-praze-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Josefa na Novém Městě v Praze",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 64,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém v tomto kostele kapucínského řádu je řezbářské dílo připisované rodině pana Josefa Chocholy (1866–1918) z Příbrami, který se později přestěhoval do Prahy na Smíchov.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-josefa-na-novem-meste-v-praze",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/a6/a64a9080-6337-4f66-b9af-2616e55e51cf.webp?v=20261124143007"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kostel-sv-jakuba-starsiho-v-prazskych-stodulkach-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel sv. Jakuba Staršího v pražských Stodůlkách",
-    "category": "Things to do",
-    "district": "Praha 13, Praha",
-    "venue": "Praha 13, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 69,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Sádrový betlém je replikou původního, sto let starého betlému, který byl v 90. letech z kostela odcizen.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-jakuba-starsiho-v-prazskych-stod",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/21/213a0fa4-aba8-4573-9230-f578a932ec1e.webp?v=20261124140352"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-tynsky-chram-chram-matky-bozi-pred-tynem-2026-12-25-1200",
-    "title": "Betlémy 2026 – Týnský chrám – chrám Matky Boží před Týnem",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 74,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Přijďte se v rámci akce Betlémy 2026 podívat na betlém do Týnského chrámu.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-tynsky-chram-chram-matky-bozi-pred-tynem",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/38/38b65404-bbe0-407b-be1c-7174f3b91057.webp?v=20261124135017"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kostel-povyseni-sv-krize-v-prazskych-kolodejich-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel Povýšení sv. Kříže v pražských Kolodějích",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 79,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém vytvořil řezbář Miroslav Hácha. Konečnou úpravu a konzervaci figurek nezištně a precizně provedli otec a syn Nachlingerovi.",
-    "source": "Kudy z nudy Prague page 2",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-povyseni-sv-krize-v-prazskych-kolod",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/49/49a5e298-cc87-48e5-af56-4e05594d11ce.webp?v=20261124134252"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-ceska-mse-vanocni-v-kostele-sv-mikulase-na-male-strane-2026-12-25-1200",
-    "title": "Česká mše vánoční v kostele sv. Mikuláše na Malé Straně",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 56,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Přijďte si poslechnout Českou mši vánoční Jakuba Jana Ryby, která se odehraje tradičně 25. a 26. prosince 2026 v kostele sv. Mikuláše v Praze na Malé Straně, vždy od 17 hodin.",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-koncert-v-kostele-sv-mikulase-na-male-str",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/93/9325fbb3-a87f-48a5-b5aa-c31ab2a6c58b.webp?v=20261123160425"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-kostel-sv-karla-boromejskeho-v-praze-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Karla Boromejského v Praze",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 61,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém je vyřezán ze dřeva, figurky jsou vysoké asi 15–30 cm. Vyřezával jej postupně pan Jirkovský v letech 2000–2010.",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-karla-boromejskeho-v-praze",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/c5/c5caf504-c77b-43d6-8538-16fd548b8859.webp?v=20261123155609"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-kostel-vsech-svatych-na-hradcanech-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel Všech svatých na Hradčanech",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 66,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém v kostele Všech svatých v areálu Pražského hradu byl objeven během druhé etapy obnovy interiéru chrámu v roce 2021. Sádrové figurky následně odborně zrestaurovala paní Dagmar Lebenhartová ve spolupráci se svou dcerou Irenou Třískovou",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-vsech-svatych-na-hradcanech",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/fc/fc1db0fd-b634-4d71-a488-d82480bafa78.webp?v=20261123144615"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-andel-pane-v-hudebnim-divadle-karlin-video-2026-12-25-1200",
-    "title": "Anděl Páně v Hudebním divadle Karlín Video",
-    "category": "Things to do",
-    "district": "Praha 8, Praha",
-    "venue": "Praha 8, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 71,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Božský muzikál podle stejnojmenné filmové pohádky.",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/andel-pane-v-hudebnim-divadle-karlin",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/e8/e8c95141-4a43-4189-b4bd-cdeece48d69e.webp?v=20261117131302"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-kostel-sv-jakuba-starsiho-v-petrovicich-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Jakuba Staršího v Petrovicích",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 76,
-    "english": false,
-    "color": "#c8941d",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Petrovický betlém má tradici již od začátku tohoto století. Jeho autorkou je MUDr. Jiřina Němcová. Na samém počátku byla myšlenka oslovit především všechny děti ve farnosti. Nicméně časem se ukázalo, že se cítí osloveny nejen děti.",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-jakuba-starsiho-v-petrovicich",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/4e/4edcbc65-a2bb-4f14-afa0-020dcbfe7313.webp?v=20261111210733"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-kostel-sv-frantiska-z-assisi-na-habrovce-v-krci-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel sv. Františka z Assisi na Habrovce v Krči",
-    "category": "Things to do",
-    "district": "Praha 4, Praha",
-    "venue": "Praha 4, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 81,
-    "english": false,
-    "color": "#4b7b8a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Na Praze 4, v Krči si 25. prosince 2026 můžete přijít prohlédnout betlém do kostela sv. Františka z Assisi, Habrovka.",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/kostel-sv-frantiska-z-assisi",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/de/de1ac219-4405-40f8-ae77-e5d917b309b2.webp?v=20261111203612"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-ceska-mse-vanocni-hej-mistre-v-kostele-sv-vaclava-na-smichove-2026-12-25-1200",
-    "title": "Česká mše vánoční \"Hej, mistře...\" v kostele sv. Václava na Smíchově",
-    "category": "Things to do",
-    "district": "Praha 5, Praha",
-    "venue": "Praha 5, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 86,
-    "english": false,
-    "color": "#d63f2e",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Vánoční koncert Bach-Collegia Praha je tradiční hudební akce, která se koná každoročně vždy na Boží hod vánoční 25.12. v kostele sv. Václava na Smíchově v Praze 5. Na programu je nejznámější vánoční skladba Jakuba Jana Ryby – Česká mše váno",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/ceska-mse-vanocni-hej-mistre-1",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/dd/dda58c5c-75fb-4ae3-b330-6c342c66aad9.webp?v=20260903212257"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-pulnocni-mse-a-vanocni-liturgie-v-kostele-panny-marie-vitezne-prazske-jezulatko-2026-12-25-1200",
-    "title": "Půlnoční mše a vánoční liturgie v kostele Panny Marie Vítězné – Pražské Jezulátko",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 59,
-    "english": false,
-    "color": "#344b77",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Poutní kostel, ve kterém je uchovávána a uctívána světoznámá soška Pražského Jezulátka, se nachází v Praze na Malé Straně v Karmelitské ulici. Kostel, zasvěcený Panně Marii Vítězné, je každoročně cílem statisíců věřících z Čech i z celého s",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/pulnocni-mse-se-zpevem-koled-v-kostele-panny-marie",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/97/97c1d1f0-0005-4ab1-9b37-f45850006173.webp?v=20261222130156"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-kostel-steti-sv-jana-krtitele-v-hostivari-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel Stětí sv. Jana Křtitele v Hostivaři",
-    "category": "Things to do",
-    "district": "Praha 10, Praha",
-    "venue": "Praha 10, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 64,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Menší betlém je po celou vánoční dobu umístěný v otevřeném oltářním stole v kostele. Přístup do kostela je možný jen v době bohoslužeb, nahlédnout lze přes mříž vchodových dveří.",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-steti-sv-jana-krtitele-v-hostivari",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/ae/aebd97bf-efde-4a9c-9f85-ab0854d0ecac.webp?v=20261218040648"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-vanocni-mse-v-kostele-sv-ludmily-na-vinohradech-v-praze-2026-12-25-1200",
-    "title": "Vánoční mše v kostele sv. Ludmily na Vinohradech v Praze",
-    "category": "Things to do",
-    "district": "Praha 2, Praha",
-    "venue": "Praha 2, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 69,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Dominanta pražských Vinohrad vás zve i v roce 2026 na vánoční mše. 24. 12. 2026 se zde uskuteční Půlnoční mše svatá.",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/pulnocni-mse-v-kostele-sv-ludmily-na-vinohradech",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/bc/bcaf24a2-e9ac-4897-b121-5d041c961851.webp?v=20261211052450"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-kostel-sv-mateje-v-prazskych-dejvicich-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Matěje v pražských Dejvicích",
-    "category": "Things to do",
-    "district": "Praha 6, Praha",
-    "venue": "Praha 6, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 74,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "V době největší slávy měly jesličky přes 300 figurek zdobených autentickými kroji ze všech koutů naší země a fronty na výstavu sahaly až ke dveřím na hřbitov. Současná podoba perníkových jesliček je dílem učně paní Horálkové, Daniela Zítky,",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-mateje-v-dejvicich",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/fb/fb189f7c-cf46-4efc-80e7-381d89750d33.webp?v=20261124144526"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-betlemy-2026-kostel-panny-marie-kralovny-andelu-loreta-praha-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel Panny Marie Královny andělů – Loreta Praha",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 56,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Odhaduje se, že nejstarší postavy betlému mohly vzniknout už ve 2. čtvrtině 18. století, zřejmě zásluhou jednoho bratra kapucína. Ten údajně betlém vytvářel 10 let. Lze předpokládat, že soubor byl zhotoven v českém prostředí autorem dobře o",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-panny-marie-kralovny-andelu-loreta",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/c7/c7db96b1-92d6-4292-9118-97087284ca71.webp?v=20261111140659"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-pulnocni-mse-a-vanoce-v-bazilice-nanebevzeti-panny-marie-na-strahove-2026-12-25-1200",
-    "title": "Půlnoční mše a Vánoce v Bazilice Nanebevzetí Panny Marie na Strahově",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 66,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Přijďte na vánoční program do baziliky Nanebevzetí Panny Marie na Strahově. Nebude chybět půlnoční mše i Česká mše vánoční Jakuba Jana Ryby.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/pulnocni-mse-a-vanoce-v-bazilice-nanebevzeti-panny",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/58/5803b68c-4afa-4195-b139-94edd76e43dc.webp?v=20261224132511"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-betlemy-2026-kostel-sv-antonina-paduanskeho-v-holesovicich-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Antonína Paduánského v Holešovicích",
-    "category": "Things to do",
-    "district": "Praha 7, Praha",
-    "venue": "Praha 7, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 71,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Slovanský betlém zhotovil akademický sochař Václav Cvekl, autorem pozadí je Karel Štapfer. Historie tohoto Cveklova betlému začíná okolo roku 1904. Postupně byl betlém doplňován o krojované figurky dalších slovanských národů.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-antonina-paduanskeho-v-holesovic",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/da/dabd4d84-194f-40b1-8f30-0ea8efecd5bc.webp?v=20261222143121"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-betlemy-2026-kostel-sv-prokopa-v-braniku-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Prokopa v Braníku",
-    "category": "Things to do",
-    "district": "Praha 4, Praha",
-    "venue": "Praha 4, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 81,
-    "english": false,
-    "color": "#4b7b8a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Od roku 1926 je v branickém kostele instalován vyřezávaný betlém jihotyrolské provenience, který dodala firma Insamt-Prinoth z Ortisei (Itálie).",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-prokopa-v-braniku",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/a5/a585c042-2a41-452f-8a49-c70b4bdcf0af.webp?v=20261221034624"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-betlemy-2026-kostel-sv-prokopa-v-hrncirich-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Prokopa v Hrnčířích",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 64,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém v hrnčířském kostele tvoří sádrové figurky postav Svaté rodiny, pastýřů, ovcí, vola a oslíka o velikosti přibližně 20 cm. Chlév je dřevěný se slaměnou střechou. Původ a stáří betlému neznáme.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-prokopa-v-hrncirich",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/90/9067d61e-8148-4e00-834b-3ee427633a19.webp?v=20261216095831"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-sv-jindricha-a-kunhuty-na-praze-1-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel sv. Jindřicha a Kunhuty na Praze 1",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 81,
-    "english": false,
-    "color": "#4b7b8a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém je stavěcí, dřevěný s větším množstvím barevně polychromovaných figur.",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-jindricha-a-kunhuty-na-praze-1",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/b3/b3b498ca-c7d2-4038-afed-d81381fd1ecc.webp?v=20261201105854"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-nejsvetejsiho-salvatora-na-starem-meste-v-klementinu-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel Nejsvětějšího Salvátora na Starém Městě v Klementinu",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 86,
-    "english": false,
-    "color": "#d63f2e",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Základem betlému je dílo řezbářské dílny Jana Procházky (1854–1944) z Příbrami. Kvalitní práce je doplněna několika sádrovými figurami.",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-nejsvetejsiho-salvatora-na-starem-m",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/dc/dcabd876-ca9e-4cae-ba25-7be97144abe4.webp?v=20261201105825"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-sv-josefa-na-male-strane-v-praze-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Josefa na Malé Straně v Praze",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 59,
-    "english": false,
-    "color": "#344b77",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém je zasazen do prosté scenérie, jejímž ústředním motivem je jednoduchá chýše, v níž spočívá Svatá rodina. K ní přistupují tři králové v doprovodu s družinou z jedné strany a pastýři ze strany druhé. Každá z figur upírá svůj pohled k j",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-josefa-na-male-strane-v-praze",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/2b/2bf62692-c2ff-47fc-900a-b94e4e401b7c.webp?v=20261125100304"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-sv-vojtecha-v-praze-na-novem-meste-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel sv. Vojtěcha v Praze na Novém Městě",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 64,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém z lipového dřeva vyřezal mistr Jan Florián (1921–2007) ze Staré Říše v jihlavském okrese, tedy z Betlémářského kraje.",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-vojtecha-v-praze-na-novem-meste",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/ca/ca335af4-c57c-48a8-ae86-10960ba174b8.webp?v=20261124143236"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-sv-tomase-v-praze-2026-12-25-1200",
-    "title": "Betlémy 2026 – kostel sv. Tomáše v Praze",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 74,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Dřevěný betlém byl zhotoven zřejmě na přelomu 19. a 20. století. Kompozice je tvořena klasickými figurami, které se objevují téměř v každých jesličkách.",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-tomase",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/95/95976614-66c5-4fb2-b1bc-d4e029a29bb8.webp?v=20261124141653"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-sv-michaela-archandela-v-podoli-2026-12-25-1200",
-    "title": "Betlémy 2026 – Kostel sv. Michaela Archanděla v Podolí",
-    "category": "Things to do",
-    "district": "Praha 4, Praha",
-    "venue": "Praha 4, Praha",
-    "date": "2026-12-25T12:00:00",
-    "price": null,
-    "popularity": 79,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Základ jesliček pochází od firmy řezbáře Františka Vratislava Buka. Od jeho standardních děl se betlém liší přidáním několika netypických figur; dokladem je soška Panny Marie s dítětem.",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-michaela-archandela-v-podoli",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/15/159b8591-089b-4bbe-8ca1-420b1cc63015.webp?v=20261124141033"
-  },
-  {
-    "id": "prague-eu-events-the-nutcracker-louskacek-2026-12-25-1400",
-    "title": "The Nutcracker (Louskáček)",
-    "category": "Theatre",
-    "district": "Prague",
-    "venue": "Broadway Theatre",
-    "date": "2026-12-25T14:00:00",
-    "price": null,
-    "popularity": 69,
-    "english": true,
-    "color": "#9e3f4f",
-    "tags": [
-      "Ballet",
-      "Prague.eu"
-    ],
-    "description": "Ballet listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu performing arts",
-    "sourceUrl": "https://prague.eu/en/akce/the-nutcracker-louskacek/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/10125752/VeniceAI_HExvqlH.png"
-  },
-  {
-    "id": "prague-eu-events-czech-christmas-mass-by-matej-forman-2026-12-25-1500",
-    "title": "Czech Christmas Mass by Matěj Forman",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Church of Sts Simon and Jude",
-    "date": "2026-12-25T15:00:00",
-    "price": null,
-    "popularity": 82,
-    "english": true,
-    "color": "#9e3f4f",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts + Prague.eu performing arts",
-    "sourceUrl": "https://prague.eu/en/akce/magical-czech-christmass-mass-by-matej-forman/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/08/05131052/2026-12-25_Rybovka-v-kostelec-PetraHajska.jpg"
-  },
-  {
-    "id": "prague-eu-events-jakub-jan-ryba-ceska-mse-vanocni-christmas-day-concert-in-the-church-2026-12-25-1500",
-    "title": "Jakub Jan Ryba: Česká mše vánoční — Christmas Day concert in the church",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Church of the Infant Jesus of Prague",
-    "date": "2026-12-25T15:00:00",
-    "price": null,
-    "popularity": 51,
-    "english": true,
-    "color": "#4b7b8a",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/jakub-jan-ryba-ceska-mse-vanocni-christmas-day-charity-concert/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/23102018/IMG_8717.jpg"
-  },
-  {
-    "id": "prague-eu-events-christmas-classic-spectacular-in-mirror-chapel-2026-12-25-1500",
-    "title": "Christmas Classic Spectacular in Mirror Chapel",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Mirror Chapel of the Klementinum",
-    "date": "2026-12-25T15:00:00",
-    "price": null,
-    "popularity": 81,
-    "english": true,
-    "color": "#9e3f4f",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/christmas-classic-spectacular-in-mirror-chapel/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/06/27144808/zrkaple-web-2.jpg"
-  },
-  {
-    "id": "prague-eu-events-czech-christmas-mass-hey-master-2026-12-25-1600",
-    "title": "Czech Christmas Mass “Hey, Master…”",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Church of St Václav",
-    "date": "2026-12-25T16:00:00",
-    "price": null,
-    "popularity": 58,
-    "english": true,
-    "color": "#d63f2e",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/czech-christmas-mass-hey-master/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/26083150/AdobeStock_201547449.jpg"
-  },
-  {
-    "id": "prague-eu-events-christmas-concert-j-j-ryba-czech-christmas-mass-2026-12-25-1600",
-    "title": "Christmas Concert — J. J. Ryba: Czech Christmas Mass",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Rudolfinum",
-    "date": "2026-12-25T16:00:00",
-    "price": null,
-    "popularity": 65,
-    "english": true,
-    "color": "#344b77",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/christmas-concert-j-j-ryba-czech-christmas-mass-2/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/10133648/889652676_1725277045851308_1458371877652854540_n.jpg"
-  },
-  {
-    "id": "prague-eu-events-the-best-of-image-2026-12-25-1600",
-    "title": "The Best of Image",
-    "category": "Theatre",
-    "district": "Prague",
-    "venue": "Image Theatre",
-    "date": "2026-12-25T16:00:00",
-    "price": null,
-    "popularity": 53,
-    "english": true,
-    "color": "#33794c",
-    "tags": [
-      "Black Light & Shadow Theatre",
-      "Prague.eu"
-    ],
-    "description": "Black Light & Shadow Theatre listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu performing arts",
-    "sourceUrl": "https://prague.eu/en/akce/the-best-of-image/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/13060459/71b-kolo-e2-35-.jpg"
-  },
-  {
-    "id": "prague-eu-events-consortium-pragense-orchestra-christmas-concert-2026-12-25-1700",
-    "title": "Consortium Pragense Orchestra Christmas Concert",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Church of the Holy Saviour",
-    "date": "2026-12-25T17:00:00",
-    "price": null,
-    "popularity": 72,
-    "english": true,
-    "color": "#7246a8",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/consortium-pragense-orchestra-christmas-concert/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/12/18131016/928029530_29084167117950838_9108111914788957045_n-e1797596725900.jpg"
-  },
-  {
-    "id": "prague-eu-events-christmas-concert-at-st-nicholas-church-2026-12-25-1700",
-    "title": "Christmas concert at St. Nicholas Church",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "St Nicholas Church at Malá Strana",
-    "date": "2026-12-25T17:00:00",
-    "price": null,
-    "popularity": 55,
-    "english": true,
-    "color": "#c8941d",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/christmas-concert-at-st-nicholas-church/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/12124544/DSC_1609.jpg"
-  },
-  {
-    "id": "prague-eu-events-christmas-concerts-at-st-martins-church-in-the-wall-2026-12-25-1700",
-    "title": "Christmas concerts at St. Martin’s Church in the Wall",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Church of St Martin in the Wall",
-    "date": "2026-12-25T17:00:00",
-    "price": null,
-    "popularity": 69,
-    "english": true,
-    "color": "#d63f2e",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/christmas-concerts-at-st-martins-church-in-the-wall/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/03111417/img-7304.jpg"
-  },
-  {
-    "id": "prague-eu-events-antologia-2026-12-25-1800",
-    "title": "Antología",
-    "category": "Theatre",
-    "district": "Prague",
-    "venue": "Black Light Theatre Srnec",
-    "date": "2026-12-25T18:00:00",
-    "price": null,
-    "popularity": 85,
-    "english": true,
-    "color": "#c8941d",
-    "tags": [
-      "Black Light & Shadow Theatre",
-      "Prague.eu"
-    ],
-    "description": "Black Light & Shadow Theatre listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu performing arts",
-    "sourceUrl": "https://prague.eu/en/akce/antologia/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/20124109/485279798_1275791080659825_8091611875656143217_n.jpg"
-  },
-  {
-    "id": "prague-eu-events-la-boheme-2026-12-25-1800",
-    "title": "La bohème",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "State Opera",
-    "date": "2026-12-25T18:00:00",
-    "price": null,
-    "popularity": 91,
-    "english": true,
-    "color": "#344b77",
-    "tags": [
-      "Opera",
-      "Prague.eu"
-    ],
-    "description": "Opera listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu performing arts",
-    "sourceUrl": "https://prague.eu/en/akce/la-boheme/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/08135141/1730467446-bohema-la-boheme-img_5563.jpg"
-  },
-  {
-    "id": "prague-eu-events-christmas-gala-concert-2026-12-25-2000",
-    "title": "Christmas Gala Concert",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Rudolfinum",
-    "date": "2026-12-25T20:00:00",
-    "price": null,
-    "popularity": 89,
-    "english": true,
-    "color": "#c8941d",
-    "tags": [
-      "Classical Music",
-      "Prague.eu"
-    ],
-    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/christmas-gala-concert/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/08131355/Rudolfinum_zasnezene_1.jpg"
-  },
-  {
-    "id": "prague-eu-events-bass-clef-company-2026-12-25-2000",
-    "title": "Bass Clef Company",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Jazz Republic",
-    "date": "2026-12-25T20:00:00",
-    "price": null,
-    "popularity": 87,
-    "english": true,
-    "color": "#c8941d",
-    "tags": [
-      "Live Music & Gigs",
-      "Prague.eu"
-    ],
-    "description": "Live Music & Gigs listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/bass-clef-company/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/29090438/vit_svec__bass_clef_company___leader_-2a.jpg"
-  },
-  {
-    "id": "prague-eu-events-story-of-wow-2026-12-25-2000",
-    "title": "Story of WOW",
-    "category": "Theatre",
-    "district": "Prague",
-    "venue": "Wow Black Light Theatre",
-    "date": "2026-12-25T20:00:00",
-    "price": null,
-    "popularity": 92,
-    "english": true,
-    "color": "#4b7b8a",
-    "tags": [
-      "Black Light & Shadow Theatre",
-      "Prague.eu"
-    ],
-    "description": "Black Light & Shadow Theatre listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu performing arts",
-    "sourceUrl": "https://prague.eu/en/akce/story-of-wow/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/13060440/hero.jpg"
-  },
-  {
-    "id": "prague-eu-events-images-of-love-2026-12-25-2030",
-    "title": "Images of love",
-    "category": "Theatre",
-    "district": "Prague",
-    "venue": "HILT black light theatre Prague",
-    "date": "2026-12-25T20:30:00",
-    "price": null,
-    "popularity": 87,
-    "english": true,
-    "color": "#344b77",
-    "tags": [
-      "Black Light & Shadow Theatre",
-      "Prague.eu"
-    ],
-    "description": "Black Light & Shadow Theatre listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu performing arts",
-    "sourceUrl": "https://prague.eu/en/akce/image-of-love/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/09/04134310/1x1-Black-Light-Theatre-HILT-images-OF-love-DUO-HEART-1.jpg"
-  },
-  {
-    "id": "prague-eu-events-laco-deczi-2026-12-25-2200",
-    "title": "Laco Deczi",
-    "category": "Concerts",
-    "district": "Prague",
-    "venue": "Jazz Dock",
-    "date": "2026-12-25T22:00:00",
-    "price": null,
-    "popularity": 59,
-    "english": true,
-    "color": "#9e3f4f",
-    "tags": [
-      "Live Music & Gigs",
-      "Prague.eu"
-    ],
-    "description": "Live Music & Gigs listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
-    "source": "Prague.eu events + Prague.eu concerts",
-    "sourceUrl": "https://prague.eu/en/akce/laco-deczi/",
-    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/06/10114517/Laco_Deczi_10-1-e1778838591717.webp"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-bazilika-nanebevzeti-panny-marie-na-strahove-2026-12-26-0000",
-    "title": "Betlémy 2026 – Bazilika Nanebevzetí Panny Marie na Strahově",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 79,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Strahovský betlém vytvořil – po pádu komunismu a vrácení kláštera premonstrátům – na prosbu opata Michaela Josefa Pojezdného Jan Florian (1921–2007). Letos je betlém k vidění od 24. prosince 2026 do 10. ledna 2027.",
-    "source": "Kudy z nudy Prague page 3",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/bazilika-nanebevzeti-panny-marie-na-strahove-kom",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/ee/eedfb00f-e0d4-4049-924b-2adf61fc715b.webp?v=20261124134736"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-memorial-alfreda-nikodema-2026-2026-12-26-0000",
-    "title": "Memoriál Alfreda Nikodéma 2026",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 61,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "80. ročník nejstarší otužilecké akce v České republice se koná v Praze na řece Vltavě mezi Střeleckým a Slovanským ostrovem, 26. 12. 2026.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/memorial-alfreda-nikodema-1",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/06/06364d22-adff-43f8-b4d3-6c678f45c393.webp?v=20260929220210"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-a-christmas-jazz-evening-with-triz-2026-12-26-0000",
-    "title": "A Christmas Jazz evening with Triz",
-    "category": "Things to do",
-    "district": "Praha 2, Praha",
-    "venue": "Praha 2, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 76,
-    "english": false,
-    "color": "#c8941d",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "V pražském Gatsby Hall vystoupí talentovaná zpěvačka Triz s podmanivým hlasem. Čekají vás slavné vánoční hity v jazzovém podání, kouzelná sváteční atmosféra a speciální vánoční koktejly.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/a-christmas-jazz-evening-with-triz",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/f2/f2c9569b-a11c-43d5-88c8-8994a5650835.webp?v=20261222131747"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-laco-deczi-new-york-celula-video-2026-12-26-0000",
-    "title": "Laco Deczi & New York Celula Video",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 86,
-    "english": false,
-    "color": "#d63f2e",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Legendární trumpetista, žijící již mnoho let v USA, přijíždí opět do České republiky a jednou ze zastávek jeho turné bude také Jazz Dock!",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/laco-deczi-new-york-celula-5",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/62/623bf924-623a-49e2-8e22-d531932cdaf0.webp?v=20261219145313"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-justin-lavash-video-2026-12-26-0000",
-    "title": "Justin Lavash Video",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 59,
-    "english": false,
-    "color": "#344b77",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "V Čechách žijící britský fingerstyle kytarista – kytarista mimořádného talentu a uznávaný zpěvák/skladatel Justin Lavash oslaví vydání svého nového alba Witness v Jazz Docku.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/justin-lavash-solo",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/8c/8ca81f1f-4ea2-4ec3-8919-be81f58e783d.webp?v=20261219145300"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-vanoce-v-divadle-minor-2026-12-26-0000",
-    "title": "Vánoce v divadle Minor",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 69,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Aneb příběh o narození pro diváky od 7 let.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/vanoce-v-divadle-minor",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/65/65f8cc71-e84a-4b16-ae46-9cb16f790c1c.webp?v=20261216030531"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-jazz-dock-detem-kouzelne-vanoce-video-2026-12-26-0000",
-    "title": "Jazz Dock Dětem – Kouzelné Vánoce Video",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 74,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Přijďte s námi prožít kouzelný vánoční příběh plný písniček, pohádkové atmosféry a vánočních přání. Dva milí andílci provedou děti přípravami na Vánoce a společně s nimi vytvoří krásnou vánoční atmosféru.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/jazz-dock-detem-cirkus-prditko",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/46/464b20c8-1886-4ac0-9458-688e24b6e774.webp?v=20261215160434"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-4-komentovana-prohlidka-minoritsky-klaster-u-sv-jakuba-na-starem-meste-jinak-2026-12-26-0000",
-    "title": "Komentovaná prohlídka – Minoritský klášter u sv. Jakuba na Starém Městě jinak",
-    "category": "Things to do",
-    "district": "Praha 2, Praha",
-    "venue": "Praha 2, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 79,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Sejdeme se před klášterem sv. Jakuba ve Štupartské ulici. Vstoupíme do nově zpřístupněného kláštera minoritů.",
-    "source": "Kudy z nudy Prague page 4",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/komentovana-prohlidka-minoritsky-klaster-u-sv-jaku",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/1c/1c6c2b19-b53e-402b-a4dd-e66220411376.webp?v=20261214141541"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-vecer-plny-tajemstvi-romantika-a-zahady-kralovske-cesty-2026-12-26-0000",
-    "title": "Večer plný tajemství – romantika a záhady Královské cesty",
-    "category": "Things to do",
-    "district": "Praha 2, Praha",
-    "venue": "Praha 2, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 56,
-    "english": false,
-    "color": "#7246a8",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Vydejme se společně na nezapomenutelnou vycházku po Královské cestě, která vás zavede na historickou trasu plnou krásy a vzrušení. Vychutnejte si atmosféru pražských ulic večer, kdy se architektura a osvětlení spojují do jedinečného divadla",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/kralovska-cesta-v-praze",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/6c/6cce2dc5-7074-4c82-a592-a2c044196dc0.webp?v=20261214141500"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-lety-ke-hvezdam-fantasticky-vesmirny-porad-stefanikovy-hvezdarny-2026-12-26-0000",
-    "title": "Lety ke hvězdám – fantastický vesmírný pořad Štefánikovy hvězdárny",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 61,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Fantastický výlet začíná na planetě Zemi, odkud bude startovat kosmická raketa, ve které děti navštíví nejen všechny planety Sluneční soustavy, ale i objekty vzdáleného vesmíru.",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/show-s-kapalnym-dusikem-na-stefanikove-hvezdar-1",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/5c/5c938a8b-1c28-4eb7-ba8c-b7ee0e52be60.webp?v=20261213142201"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-cesta-za-kometou-ve-stefanikove-hvezdarne-2026-12-26-0000",
-    "title": "Cesta za kometou ve Štefánikově hvězdárně",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 66,
-    "english": false,
-    "color": "#007f7a",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Byla, nebyla vesmírná sonda jménem Rosetta, která se pustila na dlouhou cestu, jejímž cílem bylo odhalit tajemství naší Sluneční soustavy. Na palubě byl také její kamarád Philae. Jejich společná cesta vedla ke kometě. Vydejte se s nimi za d",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/cesta-za-kometou-slavnostni-premiera",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/6f/6f272efe-84db-425e-90f0-84ec59c3987d.webp?v=20261212120849"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-ceska-mse-vanocni-v-hybernii-2026-video-2026-12-26-0000",
-    "title": "Česká mše vánoční v Hybernii 2026 Video",
-    "category": "Things to do",
-    "district": "Praha, Praha",
-    "venue": "Praha, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 71,
-    "english": false,
-    "color": "#9e3f4f",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Neopakovatelná vánoční podívaná s živým orchestrem, zpěváky, divadelním představením a velkolepými projekcemi v jednom!",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/ceska-mse-vanocni-20",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/72/722efd92-ab1d-42da-b34a-41e272d3c5f1.webp?v=20261211051930"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-svatojakubske-vanoce-2026-vanocni-koncert-v-bazilice-sv-jakuba-2026-12-26-0000",
-    "title": "Svatojakubské Vánoce 2026 – vánoční koncert v Bazilice sv. Jakuba",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 76,
-    "english": false,
-    "color": "#c8941d",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Srdečně zveme na tradiční vánoční koncert v Bazilice sv. Jakuba. Ve sváteční podvečer zazní krásné vánoční skladby za zvuku velkých svatojakubských varhan, na které zahraje Irena Chřibková a její hosté.",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/svatojakubske-vanoce",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/15/158e4031-0b3b-4034-986b-1dd5fdde6a4a.webp?v=20261124193950"
-  },
-  {
-    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-panny-marie-pod-retezem-2026-12-26-0000",
-    "title": "Betlémy 2026 – kostel Panny Marie Pod řetězem",
-    "category": "Things to do",
-    "district": "Praha 1, Praha",
-    "venue": "Praha 1, Praha",
-    "date": "2026-12-26T00:00:00",
-    "price": null,
-    "popularity": 69,
-    "english": false,
-    "color": "#33794c",
-    "tags": [
-      "Kudy z nudy"
-    ],
-    "description": "Betlém je ze dřeva a byl zhotoven ve druhé polovině 19. století. Klasická kompozice jesliček je utvořena polorozpadlou chýší se Svatou rodinou, volkem a oslíkem. K ústřednímu bodu betlému, malému Ježíškovi, se obrací každá z postav včetně o",
-    "source": "Kudy z nudy Prague page 5",
-    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-panny-marie-pod-retezem",
-    "imageUrl": "https://cdn.kudyznudy.cz/files/23/23735f5d-4e33-4e43-ae6e-5debbf31e193.webp?v=20261124141707"
-  },
-  {
     "id": "prague-eu-events-christmas-concert-in-pragues-old-town-2026-12-26-1200",
     "title": "Christmas Concert in Prague’s Old Town",
     "category": "Concerts",
@@ -3377,6 +1821,766 @@ window.EVENTS = [
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/12/09155912/6M3A6916-2.jpg"
   },
   {
+    "id": "goout-prague-events-harry-potter-the-exhibition-2026-12-26-1200",
+    "title": "Harry Potter: The Exhibition",
+    "category": "GoOut",
+    "district": "Prague",
+    "venue": "PVA Expo Prague Letnany",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 58,
+    "english": true,
+    "color": "#7246a8",
+    "tags": [
+      "GoOut"
+    ],
+    "description": "Wands ready—Harry Potter: The Exhibition is coming to Prague! Harry Potter™: The Exhibition is a groundbreaking touring experience that celebrates the magical world of Harry Potter™ and beyond. Through immersive storytelling, cutting-edge t",
+    "source": "GoOut Prague events",
+    "sourceUrl": "https://goout.net/en/harry-potter-the-exhibition/szchbjy/",
+    "imageUrl": "https://goout.net/i/139/1395788-383.jpg"
+  },
+  {
+    "id": "goout-prague-events-signal-space-digital-art-gallery-museum-2026-12-26-1200",
+    "title": "Signal Space: Digital Art Gallery & Museum",
+    "category": "GoOut",
+    "district": "Prague",
+    "venue": "Signal Space",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 63,
+    "english": true,
+    "color": "#33794c",
+    "tags": [
+      "GoOut"
+    ],
+    "description": "**Step inside the art.** Signal Space is Prague’s largest digital art gallery, created by the team behind *Signal Festival* — Prague’s internationally known festival of digital and creative culture, attracting around 500,000 visitors every ",
+    "source": "GoOut Prague events",
+    "sourceUrl": "https://goout.net/en/signal-space-digital-art-gallery-and-museum/szbosly/",
+    "imageUrl": "https://goout.net/i/140/1403290-383.jpg"
+  },
+  {
+    "id": "goout-prague-events-lumia-gallery-2026-12-26-1200",
+    "title": "Lumia Gallery",
+    "category": "GoOut",
+    "district": "Prague",
+    "venue": "Galerie audiovizuálního umění",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 68,
+    "english": true,
+    "color": "#007f7a",
+    "tags": [
+      "GoOut"
+    ],
+    "description": "*Akce Lumia Gallery: LOADED_03: Opening nové části + Makoto Inoue je součástí standardního vstupu do galerie.* **Lumia Gallery: Boundless imagination in light.** At Celetná 15, just a few steps from Old Town Square, a gallery hidden behind ",
+    "source": "GoOut Prague events",
+    "sourceUrl": "https://goout.net/en/lumia-gallery/szakohy/",
+    "imageUrl": "https://goout.net/i/136/1361540-383.jpg"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-betlemy-2026-bazilika-nanebevzeti-panny-marie-na-strahove-2026-12-26-1200",
+    "title": "Betlémy 2026 – Bazilika Nanebevzetí Panny Marie na Strahově",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 56,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Strahovský betlém vytvořil – po pádu komunismu a vrácení kláštera premonstrátům – na prosbu opata Michaela Josefa Pojezdného Jan Florian (1921–2007). Letos je betlém k vidění od 24. prosince 2026 do 10. ledna 2027.",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/bazilika-nanebevzeti-panny-marie-na-strahove-kom",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/ee/eedfb00f-e0d4-4049-924b-2adf61fc715b.webp?v=20261124134736"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-betlemy-2026-kostel-sv-terezie-od-ditete-jezise-v-kobylisich-2026-12-26-1200",
+    "title": "Betlémy 2026 – Kostel sv. Terezie od Dítěte Ježíše v Kobylisích",
+    "category": "Things to do",
+    "district": "Praha 8, Praha",
+    "venue": "Praha 8, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 61,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Kromě klasického betléma s dřevěnými figurkami je specialitou našeho kostela korálkový betlém. Je to originální dílo farníka pana Jiřího Janáka. Má mnoho zvláštností. Koledníci jsou stylizováni do českých a moravských krojů (vše z korálků).",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-terezie-od-ditete-jezise-v-kobyl",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/b5/b509b02c-332f-4def-9c58-d00507fcc7c5.webp?v=20261124134134"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-memorial-alfreda-nikodema-2026-2026-12-26-1200",
+    "title": "Memoriál Alfreda Nikodéma 2026",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 66,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "80. ročník nejstarší otužilecké akce v České republice se koná v Praze na řece Vltavě mezi Střeleckým a Slovanským ostrovem, 26. 12. 2026.",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/memorial-alfreda-nikodema-1",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/06/06364d22-adff-43f8-b4d3-6c678f45c393.webp?v=20260929220210"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-vanocni-party-s-dj-fally-v-gatsby-hall-2026-12-26-1200",
+    "title": "Vánoční párty s DJ Fally v Gatsby Hall",
+    "category": "Things to do",
+    "district": "Praha 2, Praha",
+    "venue": "Praha 2, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 71,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Vánoční hudební večer v pražském klubu Gatsby Hall nabídne set DJ Fally zaměřený na největší taneční hity 80., 90. a nultých let.",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/dj-fally-christmas-party-at-gatsby-hall",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/4c/4c8777b5-3ef7-4f59-b041-1545d42345d0.webp?v=20261226110638"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-a-christmas-jazz-evening-with-triz-2026-12-26-1200",
+    "title": "A Christmas Jazz evening with Triz",
+    "category": "Things to do",
+    "district": "Praha 2, Praha",
+    "venue": "Praha 2, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 76,
+    "english": false,
+    "color": "#c8941d",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "V pražském Gatsby Hall vystoupí talentovaná zpěvačka Triz s podmanivým hlasem. Čekají vás slavné vánoční hity v jazzovém podání, kouzelná sváteční atmosféra a speciální vánoční koktejly.",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/a-christmas-jazz-evening-with-triz",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/f2/f2c9569b-a11c-43d5-88c8-8994a5650835.webp?v=20261226032607"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-laco-deczi-new-york-celula-video-2026-12-26-1200",
+    "title": "Laco Deczi & New York Celula Video",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 81,
+    "english": false,
+    "color": "#4b7b8a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Legendární trumpetista, žijící již mnoho let v USA, přijíždí opět do České republiky a jednou ze zastávek jeho turné bude také Jazz Dock!",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/laco-deczi-new-york-celula-5",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/62/623bf924-623a-49e2-8e22-d531932cdaf0.webp?v=20261219145313"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-justin-lavash-video-2026-12-26-1200",
+    "title": "Justin Lavash Video",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 59,
+    "english": false,
+    "color": "#344b77",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "V Čechách žijící britský fingerstyle kytarista – kytarista mimořádného talentu a uznávaný zpěvák/skladatel Justin Lavash oslaví vydání svého nového alba Witness v Jazz Docku.",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/justin-lavash-solo",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/8c/8ca81f1f-4ea2-4ec3-8919-be81f58e783d.webp?v=20261219145300"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-vanoce-v-divadle-minor-2026-12-26-1200",
+    "title": "Vánoce v divadle Minor",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 64,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Aneb příběh o narození pro diváky od 7 let.",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vanoce-v-divadle-minor",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/65/65f8cc71-e84a-4b16-ae46-9cb16f790c1c.webp?v=20261216030531"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-jazz-dock-detem-kouzelne-vanoce-video-2026-12-26-1200",
+    "title": "Jazz Dock Dětem – Kouzelné Vánoce Video",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 69,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Přijďte s námi prožít kouzelný vánoční příběh plný písniček, pohádkové atmosféry a vánočních přání. Dva milí andílci provedou děti přípravami na Vánoce a společně s nimi vytvoří krásnou vánoční atmosféru.",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/jazz-dock-detem-cirkus-prditko",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/46/464b20c8-1886-4ac0-9458-688e24b6e774.webp?v=20261215160434"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-komentovana-prohlidka-minoritsky-klaster-u-sv-jakuba-na-starem-meste-jinak-2026-12-26-1200",
+    "title": "Komentovaná prohlídka – Minoritský klášter u sv. Jakuba na Starém Městě jinak",
+    "category": "Things to do",
+    "district": "Praha 2, Praha",
+    "venue": "Praha 2, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 74,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Sejdeme se před klášterem sv. Jakuba ve Štupartské ulici. Vstoupíme do nově zpřístupněného kláštera minoritů.",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/komentovana-prohlidka-minoritsky-klaster-u-sv-jaku",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/1c/1c6c2b19-b53e-402b-a4dd-e66220411376.webp?v=20261214141541"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-1-vecer-plny-tajemstvi-romantika-a-zahady-kralovske-cesty-2026-12-26-1200",
+    "title": "Večer plný tajemství – romantika a záhady Královské cesty",
+    "category": "Things to do",
+    "district": "Praha 2, Praha",
+    "venue": "Praha 2, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 79,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Vydejme se společně na nezapomenutelnou vycházku po Královské cestě, která vás zavede na historickou trasu plnou krásy a vzrušení. Vychutnejte si atmosféru pražských ulic večer, kdy se architektura a osvětlení spojují do jedinečného divadla",
+    "source": "Kudy z nudy Prague page 1",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/kralovska-cesta-v-praze",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/6c/6cce2dc5-7074-4c82-a592-a2c044196dc0.webp?v=20261214141500"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-lety-ke-hvezdam-fantasticky-vesmirny-porad-stefanikovy-hvezdarny-2026-12-26-1200",
+    "title": "Lety ke hvězdám – fantastický vesmírný pořad Štefánikovy hvězdárny",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 56,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Fantastický výlet začíná na planetě Zemi, odkud bude startovat kosmická raketa, ve které děti navštíví nejen všechny planety Sluneční soustavy, ale i objekty vzdáleného vesmíru.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/show-s-kapalnym-dusikem-na-stefanikove-hvezdar-1",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/5c/5c938a8b-1c28-4eb7-ba8c-b7ee0e52be60.webp?v=20261213142201"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-cesta-za-kometou-ve-stefanikove-hvezdarne-2026-12-26-1200",
+    "title": "Cesta za kometou ve Štefánikově hvězdárně",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 61,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Byla, nebyla vesmírná sonda jménem Rosetta, která se pustila na dlouhou cestu, jejímž cílem bylo odhalit tajemství naší Sluneční soustavy. Na palubě byl také její kamarád Philae. Jejich společná cesta vedla ke kometě. Vydejte se s nimi za d",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/cesta-za-kometou-slavnostni-premiera",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/6f/6f272efe-84db-425e-90f0-84ec59c3987d.webp?v=20261212120849"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-ceska-mse-vanocni-v-hybernii-2026-video-2026-12-26-1200",
+    "title": "Česká mše vánoční v Hybernii 2026 Video",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 66,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Neopakovatelná vánoční podívaná s živým orchestrem, zpěváky, divadelním představením a velkolepými projekcemi v jednom!",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/ceska-mse-vanocni-20",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/72/722efd92-ab1d-42da-b34a-41e272d3c5f1.webp?v=20261211051930"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-vystava-betlemu-v-radotine-2026-12-26-1200",
+    "title": "Výstava betlémů v Radotíně",
+    "category": "Things to do",
+    "district": "Praha 5, Praha",
+    "venue": "Praha 5, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 71,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Výstava českých i zahraničních betlémů v kostele sv. Petra a Pavla v pražském Radotíně.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vystava-betlemu-1-1",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/c0/c0918faf-4b1e-4613-b7f0-4d0a55ecd480.webp?v=20261207154254"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-svatojakubske-vanoce-2026-vanocni-koncert-v-bazilice-sv-jakuba-2026-12-26-1200",
+    "title": "Svatojakubské Vánoce 2026 – vánoční koncert v Bazilice sv. Jakuba",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 76,
+    "english": false,
+    "color": "#c8941d",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Srdečně zveme na tradiční vánoční koncert v Bazilice sv. Jakuba. Ve sváteční podvečer zazní krásné vánoční skladby za zvuku velkých svatojakubských varhan, na které zahraje Irena Chřibková a její hosté.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/svatojakubske-vanoce",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/15/158e4031-0b3b-4034-986b-1dd5fdde6a4a.webp?v=20261124193950"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-bazilika-sv-ludmily-na-namesti-miru-v-praze-2026-12-26-1200",
+    "title": "Betlémy 2026 – bazilika sv. Ludmily na náměstí Míru v Praze",
+    "category": "Things to do",
+    "district": "Praha 2, Praha",
+    "venue": "Praha 2, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 81,
+    "english": false,
+    "color": "#4b7b8a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Jesle jsou souborem prací dvou významných českých uměleckých dílen. Základ betléma tvoří sestava hlavních kostelních figur, stáje a pozadí. Vystaveny budou od 25. 12. 2026 až do 2. 2. 2027.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-bazilika-sv-ludmily-na-namesti-miru-v-praz",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/da/dafaa6a4-beab-45e1-9f7c-65886c9c2f26.webp?v=20261204072735"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kostel-panny-marie-pod-retezem-2026-12-26-1200",
+    "title": "Betlémy 2026 – kostel Panny Marie Pod řetězem",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 86,
+    "english": false,
+    "color": "#d63f2e",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Betlém je ze dřeva a byl zhotoven ve druhé polovině 19. století. Klasická kompozice jesliček je utvořena polorozpadlou chýší se Svatou rodinou, volkem a oslíkem. K ústřednímu bodu betlému, malému Ježíškovi, se obrací každá z postav včetně o",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-panny-marie-pod-retezem",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/23/23735f5d-4e33-4e43-ae6e-5debbf31e193.webp?v=20261124141707"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kostel-povyseni-sv-krize-ve-vinori-2026-12-26-1200",
+    "title": "Betlémy 2026 – kostel Povýšení sv. Kříže ve Vinoři",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 59,
+    "english": false,
+    "color": "#344b77",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Projekt Betlémy 2025 má umožnit návštěvníkům snadnější prohlídku betlémů nejen v centru Prahy. Od 24. prosince, po celé vánoční období, jsou tyto betlémy vystaveny v pražských kostelech.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-povyseni-sv-krize-ve-vinori",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/91/91666c9e-bf71-4a4c-9960-42fa2f34ce34.webp?v=20261124134551"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-ceska-mse-vanocni-v-kostele-sv-mikulase-na-male-strane-2026-12-26-1200",
+    "title": "Česká mše vánoční v kostele sv. Mikuláše na Malé Straně",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 64,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Přijďte si poslechnout Českou mši vánoční Jakuba Jana Ryby, která se odehraje tradičně 25. a 26. prosince 2026 v kostele sv. Mikuláše v Praze na Malé Straně, vždy od 17 hodin.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-koncert-v-kostele-sv-mikulase-na-male-str",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/93/9325fbb3-a87f-48a5-b5aa-c31ab2a6c58b.webp?v=20261123160425"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kostel-sv-karla-boromejskeho-v-praze-2026-12-26-1200",
+    "title": "Betlémy 2026 – kostel sv. Karla Boromejského v Praze",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 69,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Betlém je vyřezán ze dřeva, figurky jsou vysoké asi 15–30 cm. Vyřezával jej postupně pan Jirkovský v letech 2000–2010.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-karla-boromejskeho-v-praze",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/c5/c5caf504-c77b-43d6-8538-16fd548b8859.webp?v=20261123155609"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-betlemy-2026-kaple-sv-terezie-z-kalkaty-na-chodove-2026-12-26-1200",
+    "title": "Betlémy 2026 – kaple sv. Terezie z Kalkaty na Chodově",
+    "category": "Things to do",
+    "district": "Praha 11, Praha",
+    "venue": "Praha 11, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 74,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "V moderní kapli Komunitního centra jsou před oltářem stavěny nové jesličky, které charakterizuje netradiční, ale vkusné zobrazení betlémových postav. Z nápadité řezby a barevného provedení vyzařuje radost ze zázraku zrození Ježíše.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kaple-sv-terezie-z-kalkaty-na-chodove",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/e6/e638f137-f720-4ba7-a78c-feea447b568f.webp?v=20261123145115"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-2-nedelni-komentovane-prohlidky-winternitzovy-vily-2026-12-26-1200",
+    "title": "Nedělní komentované prohlídky Winternitzovy vily",
+    "category": "Things to do",
+    "district": "Praha 5, Praha",
+    "venue": "Praha 5, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 79,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Komentované prohlídky Winternitzovy vily od Adolfa Loose a Karla Lhoty probíhají pravidelně v sobotu, neděli večerní i ve vybrané všední dny. Winternitzovu vilu naleznete na Smíchově, na adrese Na Cihlářce 10.",
+    "source": "Kudy z nudy Prague page 2",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/komentovane-prohlidky-winternitzovy-vily",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/1c/1ccb0b9e-7b3c-44a4-b523-ee8551eadafc.webp?v=20260922095010"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-tyden-sportu-zdarma-v-praze-2026-vyberte-si-nabidky-tradicnich-sportu-i-mene-obvyklych-2026-12-26-1200",
+    "title": "Týden sportu zdarma v Praze 2026 – vyberte si nabídky tradičních sportů i méně obvyklých",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 61,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "V posledním kalendářním týdnu roku, od 25. prosince do 31. prosince 2026, zdarma otevírá dveře řada pražských sportovišť. Využít můžete pestrou nabídku sportů od plavání, bruslení, lezení po spinning, squash, softball, florbal, tenis, jízdu",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/tyden-sportu-zdarma-v-praze",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/64/64e9abea-9088-413d-b63d-c02703c35d28.webp?v=20261209152342"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-pulnocni-mse-a-vanoce-v-katedrale-sv-vita-na-prazskem-hrade-2026-2026-12-26-1200",
+    "title": "Půlnoční mše a Vánoce v katedrále sv. Víta na Pražském hradě 2026",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 71,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Půlnoční mše svatá rozezní katedrálu sv. Víta o půlnoci z 24. na 25. prosince. Celebruje Mons. Stanislav Přibyl, arcibiskup pražský.",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/pulnocni-mse-v-katedrale-sv-vita-na-prazskem-hrad",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/3a/3a680600-1482-439b-835c-d65b16b8669d.webp?v=20261130200350"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-vanocni-svatky-v-tropickem-skleniku-fata-morgana-v-troji-2026-12-26-1200",
+    "title": "Vánoční svátky v tropickém skleníku Fata Morgana v Troji",
+    "category": "Things to do",
+    "district": "Praha 7, Praha",
+    "venue": "Praha 7, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 76,
+    "english": false,
+    "color": "#c8941d",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Výlet tropickou přírodou je snem, který si lze v Troji splnit i na Vánoce. Pozoruhodné tvary rostlin, roztodivné barvy a zajímavé struktury porostu se neustále mění; rozkvétají rozmanité typy květů, a dokonce přibývají i nové druhy rostlin.",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-svatky-v-tropickem-raji-skleniku-fata-morg",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/f6/f6748154-b224-4a1c-9a42-22179dd5bd1a.webp?v=20261111100939"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-kostel-sv-jakuba-starsiho-v-kunraticich-2026-12-26-1200",
+    "title": "Betlémy 2026 – kostel sv. Jakuba Staršího v Kunraticích",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 86,
+    "english": false,
+    "color": "#d63f2e",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Sádrový betlém pochází z konce 19. století. Byl vyroben v dílně firmy B. Müllera. Restaurátorské práce v roce 2000 provedl Karel Hasse.",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-jakuba-starsiho",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/5c/5c534d9b-cb33-4ca3-aa58-2b9d5f40371a.webp?v=20261224060834"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-betlemy-2026-kostel-sv-alzbety-durynske-v-praze-kbelich-2026-12-26-1200",
+    "title": "Betlémy 2026 – kostel sv. Alžběty Durynské v Praze-Kbelích",
+    "category": "Things to do",
+    "district": "Praha 9, Praha",
+    "venue": "Praha 9, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 59,
+    "english": false,
+    "color": "#344b77",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "O vánočních svátcích se můžete přijít podívat na betlém do kostela Alžběty Durynské v Praze-Kbelích.",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-alzbety-durynske-v-praze-kbelich",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/48/4832030e-f252-4b01-8007-ae8a8c070395.webp?v=20261223170329"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-vanocni-menu-u-mateje-kotrby-2026-12-26-1200",
+    "title": "Vánoční menu U Matěje Kotrby",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 76,
+    "english": false,
+    "color": "#c8941d",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Od 24. prosince 2026 do vyprodání nabízí restaurace U Matěje Kotrby v Praze 1 vánoční menu: krémovou rybí polévku se smaženým žloutkem, hranolky z kapra s vlažným bramborovým salátem a citronovou omáčkou a teplou vánočku s vaječným likérem ",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-menu-u-mateje-kotrby",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/c6/c69fb5a1-4a7c-4053-b87f-33547d8536e9.webp?v=20261210044734"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-betlemy-2026-kostel-svate-rodiny-v-repich-v-praze-2026-12-26-1200",
+    "title": "Betlémy 2026 – Kostel Svaté Rodiny v Řepích v Praze",
+    "category": "Things to do",
+    "district": "Praha 17, Praha",
+    "venue": "Praha 17, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 81,
+    "english": false,
+    "color": "#4b7b8a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Již na první pohled jsou patrny znaky řezbářské práce Františka Vratislava Buka (1855–1927). Betlém pochází z počátku 20. století. Začátek stavění betléma je zde spojen s obnovením tohoto kostela kolem roku 2000.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-svate-rodiny-v-repich",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/19/190995cd-9a08-430f-9d3b-fac05a48bcf8.webp?v=20261209034052"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-betlemy-2026-kostel-panny-marie-vitezne-na-bile-hore-2026-12-26-1200",
+    "title": "Betlémy 2026 – Kostel Panny Marie Vítězné na Bílé Hoře",
+    "category": "Things to do",
+    "district": "Praha 17, Praha",
+    "venue": "Praha 17, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 64,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Betlém s malými figurkami a zbořeništěm pod vysokou skálou s pěkně provedeným městem, je lidovou prací, pravděpodobně z Příbramska.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-panny-marie-vitezne-na-bile-hore",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/69/693a6f7a-557c-4bbd-a6c2-d125f2e9094e.webp?v=20261201105921"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-betlemy-2026-kostel-sv-jakuba-starsiho-v-prazskych-stodulkach-2026-12-26-1200",
+    "title": "Betlémy 2026 – Kostel sv. Jakuba Staršího v pražských Stodůlkách",
+    "category": "Things to do",
+    "district": "Praha 13, Praha",
+    "venue": "Praha 13, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 79,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Sádrový betlém je replikou původního, sto let starého betlému, který byl v 90. letech z kostela odcizen.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-jakuba-starsiho-v-prazskych-stod",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/21/213a0fa4-aba8-4573-9230-f578a932ec1e.webp?v=20261124140352"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-tynsky-chram-chram-matky-bozi-pred-tynem-2026-12-26-1200",
+    "title": "Betlémy 2026 – Týnský chrám – chrám Matky Boží před Týnem",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 61,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Přijďte se v rámci akce Betlémy 2026 podívat na betlém do Týnského chrámu.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-tynsky-chram-chram-matky-bozi-pred-tynem",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/38/38b65404-bbe0-407b-be1c-7174f3b91057.webp?v=20261124135017"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-vsech-svatych-na-hradcanech-2026-12-26-1200",
+    "title": "Betlémy 2026 – kostel Všech svatých na Hradčanech",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 71,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Betlém v kostele Všech svatých v areálu Pražského hradu byl objeven během druhé etapy obnovy interiéru chrámu v roce 2021. Sádrové figurky následně odborně zrestaurovala paní Dagmar Lebenhartová ve spolupráci se svou dcerou Irenou Třískovou",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-vsech-svatych-na-hradcanech",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/fc/fc1db0fd-b634-4d71-a488-d82480bafa78.webp?v=20261123144615"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-andel-pane-v-hudebnim-divadle-karlin-video-2026-12-26-1200",
+    "title": "Anděl Páně v Hudebním divadle Karlín Video",
+    "category": "Things to do",
+    "district": "Praha 8, Praha",
+    "venue": "Praha 8, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 76,
+    "english": false,
+    "color": "#c8941d",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Božský muzikál podle stejnojmenné filmové pohádky.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/andel-pane-v-hudebnim-divadle-karlin",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/e8/e8c95141-4a43-4189-b4bd-cdeece48d69e.webp?v=20261117131302"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-sv-jakuba-starsiho-v-petrovicich-2026-12-26-1200",
+    "title": "Betlémy 2026 – kostel sv. Jakuba Staršího v Petrovicích",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 81,
+    "english": false,
+    "color": "#4b7b8a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Petrovický betlém má tradici již od začátku tohoto století. Jeho autorkou je MUDr. Jiřina Němcová. Na samém počátku byla myšlenka oslovit především všechny děti ve farnosti. Nicméně časem se ukázalo, že se cítí osloveny nejen děti.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-jakuba-starsiho-v-petrovicich",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/4e/4edcbc65-a2bb-4f14-afa0-020dcbfe7313.webp?v=20261111210733"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-pulnocni-mse-a-vanocni-liturgie-v-kostele-panny-marie-vitezne-prazske-jezulatko-2026-12-26-1200",
+    "title": "Půlnoční mše a vánoční liturgie v kostele Panny Marie Vítězné – Pražské Jezulátko",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-26T12:00:00",
+    "price": null,
+    "popularity": 79,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Poutní kostel, ve kterém je uchovávána a uctívána světoznámá soška Pražského Jezulátka, se nachází v Praze na Malé Straně v Karmelitské ulici. Kostel, zasvěcený Panně Marii Vítězné, je každoročně cílem statisíců věřících z Čech i z celého s",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/pulnocni-mse-se-zpevem-koled-v-kostele-panny-marie",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/97/97c1d1f0-0005-4ab1-9b37-f45850006173.webp?v=20261222130156"
+  },
+  {
     "id": "Z698xZu0Z16vFKOFxp",
     "title": "Kingdom of the Dinosaurs",
     "category": "Festivals",
@@ -3384,9 +2588,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2026-12-26T12:00:00",
     "price": null,
-    "popularity": 81,
+    "popularity": 78,
     "english": true,
-    "color": "#9e3f4f",
+    "color": "#007f7a",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -3397,42 +2601,422 @@ window.EVENTS = [
     "imageUrl": "https://s1.ticketm.net/dam/a/b0d/ced1c170-88d5-46aa-82a7-fd4a9c507b0d_SOURCE"
   },
   {
-    "id": "goout-prague-events-apartma-v-hotelu-plaza-2026-12-26-1600",
-    "title": "Apartmá v hotelu Plaza",
-    "category": "GoOut",
-    "district": "Prague",
-    "venue": "Bez Zábradlí Theatre",
-    "date": "2026-12-26T16:00:00",
+    "id": "kudy-z-nudy-prague-page-3-noc-betlemu-2026-2026-12-27-0000",
+    "title": "Noc betlémů 2026",
+    "category": "Things to do",
+    "district": "Praha 6, Praha",
+    "venue": "Praha 6, Praha",
+    "date": "2026-12-27T00:00:00",
     "price": null,
-    "popularity": 73,
-    "english": true,
-    "color": "#9e3f4f",
+    "popularity": 56,
+    "english": false,
+    "color": "#7246a8",
     "tags": [
-      "GoOut"
+      "Kudy z nudy"
     ],
-    "description": "Event listed by GoOut. Open the source page for tickets, venue details, and current availability.",
-    "source": "GoOut Prague events",
-    "sourceUrl": "https://goout.net/en/apartma-v-hotelu-plaza/szlfuky/",
-    "imageUrl": "https://goout.net/i/136/1369378-383.jpg"
+    "description": "V rámci Noci betlémů si od 27. do 30. prosince mohou návštěvníci prohlédnout betlémy na výstavách i za okny, využít speciálních komentovaných prohlídek a doprovodných akcí.",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/noc-betlemu",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/d6/d6ba5863-e388-4673-a56c-861ffbbb0a0f.webp?v=20261220141055"
   },
   {
-    "id": "goout-prague-events-medial-banana-cocoman-pokyman-support-2026-12-26-1700",
-    "title": "Medial Banana + Cocoman & Pokyman + support",
-    "category": "GoOut",
-    "district": "Prague",
-    "venue": "Cross Club",
-    "date": "2026-12-26T17:00:00",
+    "id": "kudy-z-nudy-prague-page-3-orientacni-beh-prazske-veze-rozhlizeci-hra-pro-male-i-velke-2026-2026-12-27-0000",
+    "title": "Orientační běh Pražské věže – rozhlížecí hra pro malé i velké 2026",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-27T00:00:00",
     "price": null,
-    "popularity": 78,
-    "english": true,
-    "color": "#c8941d",
+    "popularity": 66,
+    "english": false,
+    "color": "#007f7a",
     "tags": [
-      "GoOut"
+      "Kudy z nudy"
     ],
-    "description": "Medial Banana, Cocoman & Pokyman and support will perform on 26 December, 2026 from 6 p.m. at Cross Club.",
-    "source": "GoOut Prague events",
-    "sourceUrl": "https://goout.net/en/medial-banana+cocoman-and-pokyman+support/szybupy/",
-    "imageUrl": "https://goout.net/i/138/1388545-383.jpg"
+    "description": "Velká historicko-rozhlížecí hra pro malé i velké. Nové otázky z historie a jak jinak – opět mnoho schodů a nových pohledů na Prahu.",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/prazske-veze-2",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/02/0219e0a3-8187-4c6b-8004-4a2564bf334f.webp?v=20261207160632"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-vychazka-rilke-sto-let-pote-2026-12-27-0000",
+    "title": "Vycházka Rilke -sto let poté",
+    "category": "Things to do",
+    "district": "Praha 3, Praha",
+    "venue": "Praha 3, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 81,
+    "english": false,
+    "color": "#4b7b8a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Spolek Malostranský hřbitov zve na poslední letošní akci, která zároveň završí náš projekt Dva roky s Rilkem. V neděli 27. prosince se od 15 hodin uskuteční pietní akt u náhrobku jeho rodiny na Olšanských hřbitovech, tedy tam, kde naše puto",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vychazka-rilke-sto-let-pote",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/7f/7f110091-b884-441e-b9e3-c042d65754f5.webp?v=20261224120502"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-rychlovka-na-karlove-moste-a-bojovka-na-kampe-2026-12-27-0000",
+    "title": "Rychlovka na Karlově mostě a bojovka na Kampě",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 64,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Zlaťáky a drahokamy v průběhu celé trasy. 1. část společná na Karlově mostě, 2. část – bojovka v terénu s mapou na Kampě.",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/rychlovka-na-karlove-moste-a-bojovka-na-kampe",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/33/3379e0e7-03b3-4e7b-81af-d61b046344be.webp?v=20261222164850"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-komentovana-prohlidka-vystavou-120-let-zidovskeho-muzea-v-praze-2026-12-27-0000",
+    "title": "Komentovaná prohlídka výstavou 120 let Židovského muzea v Praze",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 69,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Nechte se s lektorkou provést novou výstavou v Historické budově Národního muzea – 120 let Židovského muzea v Praze,",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/komentovana-prohlidka-vystavou-120-let-zidovskeho",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/6a/6ace067e-59e8-44fe-88c5-6dc1df8349e3.webp?v=20261222123404"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-vivaldianno-the-show-video-2026-12-27-0000",
+    "title": "Vivaldianno The Show Video",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 74,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Úspěšná hudební show Vivaldianno, která originálním způsobem propojuje hudbu geniálního skladatele Antonia Vivaldiho s jeho výjimečným osudem a zázraky moderních technologií.",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vivaldianno-the-show",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/1b/1b582e4c-d34b-424c-98e0-4c631af99992.webp?v=20261219155408"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-3-laco-deczi-new-york-celula-video-2026-12-27-0000",
+    "title": "Laco Deczi & New York Celula Video",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 79,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Legendární trumpetista, žijící již mnoho let v USA, přijíždí opět do České republiky a jednou ze zastávek jeho turné bude také Jazz Dock!",
+    "source": "Kudy z nudy Prague page 3",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/laco-deczi-new-york-celula-5",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/62/623bf924-623a-49e2-8e22-d531932cdaf0.webp?v=20261219145313"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-popletene-vanoce-vanocni-detektivni-hra-na-chvalskem-zamku-2026-12-27-0000",
+    "title": "Popletené Vánoce – vánoční detektivní hra na Chvalském zámku",
+    "category": "Things to do",
+    "district": "Praha 9, Praha",
+    "venue": "Praha 9, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 56,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Chvalský zámek vás zve na další z vánočních detektivních her, které okoření vaše svátky o trochu dobrodružství!",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/popletene-vanoce-vanocni-detektivni-hra",
+    "imageUrl": "https://cdn.kudyznudy.cz/getmedia/1c3819f7-2653-4cd9-8c43-46ff99f380d8/akce-pro-detishutterstock-small.webp.aspx?ext=.webp"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-libozvuky-v-divadle-minor-video-2026-12-27-0000",
+    "title": "Libozvuky v divadle Minor Video",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 61,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Interaktivní hudební inscenace pro celou rodinu.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/libozvuky-v-divadle-minor",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/66/66826337-fc12-40e5-bca7-676493fb48bd.webp?v=20261216030528"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-lety-ke-hvezdam-fantasticky-vesmirny-porad-stefanikovy-hvezdarny-2026-12-27-0000",
+    "title": "Lety ke hvězdám – fantastický vesmírný pořad Štefánikovy hvězdárny",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 66,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Fantastický výlet začíná na planetě Zemi, odkud bude startovat kosmická raketa, ve které děti navštíví nejen všechny planety Sluneční soustavy, ale i objekty vzdáleného vesmíru.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/show-s-kapalnym-dusikem-na-stefanikove-hvezdar-1",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/5c/5c938a8b-1c28-4eb7-ba8c-b7ee0e52be60.webp?v=20261213142201"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-cesta-za-kometou-ve-stefanikove-hvezdarne-2026-12-27-0000",
+    "title": "Cesta za kometou ve Štefánikově hvězdárně",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 71,
+    "english": false,
+    "color": "#9e3f4f",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Byla, nebyla vesmírná sonda jménem Rosetta, která se pustila na dlouhou cestu, jejímž cílem bylo odhalit tajemství naší Sluneční soustavy. Na palubě byl také její kamarád Philae. Jejich společná cesta vedla ke kometě. Vydejte se s nimi za d",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/cesta-za-kometou-slavnostni-premiera",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/6f/6f272efe-84db-425e-90f0-84ec59c3987d.webp?v=20261212120849"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-predsilvestrovska-tancirna-tanecni-skoly-vavruska-video-2026-12-27-0000",
+    "title": "Předsilvestrovská tančírna Taneční školy Vavruška Video",
+    "category": "Things to do",
+    "district": "Praha 2, Praha",
+    "venue": "Praha 2, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 86,
+    "english": false,
+    "color": "#d63f2e",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Zveme do tradiční předsilvestrovské tančírny. Oslavte konec roku tancem v páru nebo se skupinou přátel, ale hlavně na tanečním parketě.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/predsilvestrovska-tancirna",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/39/394f1e31-9ab0-4501-827c-6ece22d7518f.webp?v=20261208145020"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-ulicky-a-pruchody-stareho-mesta-komentovana-vychazka-2026-12-27-0000",
+    "title": "Uličky a průchody Starého Města – komentovaná vycházka",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 59,
+    "english": false,
+    "color": "#344b77",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Komentovaná vycházka pražským Starým Městem odhalí mnohá skrytá zákoutí, průchody a méně frekventované uličky.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/ulicky-a-pruchody-stareho-mesta-komentovana-vychaz",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/ee/eecb8b75-30e3-4e21-ae92-e6019a95395c.webp?v=20261206123624"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-betlemy-2026-kostel-nejsvetejsiho-salvatora-na-starem-meste-v-klementinu-2026-12-27-0000",
+    "title": "Betlémy 2026 – kostel Nejsvětějšího Salvátora na Starém Městě v Klementinu",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 69,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Základem betlému je dílo řezbářské dílny Jana Procházky (1854–1944) z Příbrami. Kvalitní práce je doplněna několika sádrovými figurami.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-nejsvetejsiho-salvatora-na-starem-m",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/dc/dcabd876-ca9e-4cae-ba25-7be97144abe4.webp?v=20261201105825"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-4-vanocni-koncert-historicke-hudby-2026-12-27-0000",
+    "title": "Vánoční koncert historické hudby",
+    "category": "Things to do",
+    "district": "Praha 1, Praha",
+    "venue": "Praha 1, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 74,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Chorály a vánoční písně z nejrůznějších koutů světa napříč staletími.",
+    "source": "Kudy z nudy Prague page 4",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-koncert-historicke-hudby",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/05/05957ead-441d-47ae-bc6d-8c11ff4b91b9.webp?v=20261127211750"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-sv-ignace-v-praze-2026-12-27-0000",
+    "title": "Betlémy 2026 – kostel sv. Ignáce v Praze",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 56,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Kostel sv. Ignáce na Novém Městě vystavuje jesličky, které byly pořízeny v letech 1949–1954.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-ignace-v-praze",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/5e/5e50cd84-b314-41c9-973f-6a8484b89d58.webp?v=20261124140311"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-sv-karla-boromejskeho-v-praze-2026-12-27-0000",
+    "title": "Betlémy 2026 – kostel sv. Karla Boromejského v Praze",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 66,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Betlém je vyřezán ze dřeva, figurky jsou vysoké asi 15–30 cm. Vyřezával jej postupně pan Jirkovský v letech 2000–2010.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-karla-boromejskeho-v-praze",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/c5/c5caf504-c77b-43d6-8538-16fd548b8859.webp?v=20261123155609"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-betlemy-2026-kostel-nejsvetejsi-trojice-v-dablicich-2026-12-27-0000",
+    "title": "Betlémy 2026 – kostel Nejsvětější Trojice v Ďáblicích",
+    "category": "Things to do",
+    "district": "Praha 8, Praha",
+    "venue": "Praha 8, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 86,
+    "english": false,
+    "color": "#d63f2e",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Projekt Betlémy 2026 má umožnit návštěvníkům snadnější prohlídku betlémů nejen v centru Prahy. Od 24. prosince, po celé vánoční období, jsou tyto betlémy vystaveny v pražských kostelech.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/betlemy-kostel-nejsvetejsi-trojice-v-dablicich",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/ce/cec85499-5df9-4f9f-acc8-770adb97cc6f.webp?v=20261111160227"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-biograf-laska-2-novy-pribeh-2026-12-27-0000",
+    "title": "Biograf láska 2 – Nový příběh",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 59,
+    "english": false,
+    "color": "#344b77",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "dalších 25 slavných písní Hany Zagorové ožije na jevišti v novém muzikálu.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/biograf-laska-2-novy-pribeh-1",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/84/84e6e22a-864a-4a45-9cfc-75507a73f076.webp?v=20261021075311"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-drupi-grande-finale-v-o2-arene-2026-12-27-0000",
+    "title": "Drupi: Grande Finale v O2 areně",
+    "category": "Things to do",
+    "district": "Praha 9, Praha",
+    "venue": "Praha 9, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 64,
+    "english": false,
+    "color": "#7246a8",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Legendární italský zpěvák Drupi dorazí mezi vánočními svátky do O2 areny, aby se po úspěšném turné rozloučil s českým publikem.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/drupi-grande-finale-v-o2-arene",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/a0/a0d72be5-438a-47ad-87f4-cddb19dd1977.webp?v=20260918150902"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-freddie-concert-show-2026-12-27-0000",
+    "title": "Freddie – concert show",
+    "category": "Things to do",
+    "district": "Praha, Praha",
+    "venue": "Praha, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 69,
+    "english": false,
+    "color": "#33794c",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Strhující život Freddie Mercuryho ve 27 hitech kapely Queen.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/freddie-concert-show",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/31/3157d8bc-2fdb-4e59-bc50-7026205f364c.webp?v=20260903080350"
+  },
+  {
+    "id": "kudy-z-nudy-prague-page-5-vanocni-jizda-posazavim-2026-12-27-0000",
+    "title": "Vánoční jízda Posázavím",
+    "category": "Things to do",
+    "district": "Praha 5, Praha",
+    "venue": "Praha 5, Praha",
+    "date": "2026-12-27T00:00:00",
+    "price": null,
+    "popularity": 74,
+    "english": false,
+    "color": "#007f7a",
+    "tags": [
+      "Kudy z nudy"
+    ],
+    "description": "Prosincová jízda zvláštního rychlíku dolním a horním Posázavským pacifikem s vůní svařáku. Řazen bufetový vůz s hudebním doprovodem. Motorová lokomotiva T478.1 zvaná “Bardotka” a přípojné vozy Bdtn.",
+    "source": "Kudy z nudy Prague page 5",
+    "sourceUrl": "https://www.kudyznudy.cz/akce/vanocni-jizda-posazavim",
+    "imageUrl": "https://cdn.kudyznudy.cz/files/d8/d8440fd6-1d52-4290-825b-1cce3d1c0527.webp?v=20260611060355"
   },
   {
     "id": "goout-prague-events-sherlock-holmes-the-exhibition-2026-12-27-0900",
@@ -3442,9 +3026,9 @@ window.EVENTS = [
     "venue": "OD Bílá Labuť",
     "date": "2026-12-27T09:00:00",
     "price": null,
-    "popularity": 88,
+    "popularity": 73,
     "english": true,
-    "color": "#d63f2e",
+    "color": "#9e3f4f",
     "tags": [
       "GoOut"
     ],
@@ -3452,6 +3036,25 @@ window.EVENTS = [
     "source": "GoOut Prague events",
     "sourceUrl": "https://goout.net/en/sherlock-holmes-the-exhibition/szqeuiy/",
     "imageUrl": "https://goout.net/i/140/1408529-383.jpg"
+  },
+  {
+    "id": "goout-prague-events-invisible-exhibition-basic-tour-2026-12-27-0915",
+    "title": "Invisible Exhibition: Basic tour",
+    "category": "GoOut",
+    "district": "Prague",
+    "venue": "New Town Hall",
+    "date": "2026-12-27T09:15:00",
+    "price": null,
+    "popularity": 78,
+    "english": true,
+    "color": "#c8941d",
+    "tags": [
+      "GoOut"
+    ],
+    "description": "Event listed by GoOut. Open the source page for tickets, venue details, and current availability.",
+    "source": "GoOut Prague events",
+    "sourceUrl": "https://goout.net/en/invisible-exhibition-basic-tour/szexbby/",
+    "imageUrl": "https://goout.net/i/099/998785-383.jpg"
   },
   {
     "id": "prague-eu-events-the-beatles-groove-a-jazz-tribute-2026-12-27-1200",
@@ -3472,6 +3075,26 @@ window.EVENTS = [
     "source": "Prague.eu events + Prague.eu concerts",
     "sourceUrl": "https://prague.eu/en/akce/come-together-in-jazz-a-beatles-tribute/",
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/31121434/AdobeStock_565483788.jpg"
+  },
+  {
+    "id": "prague-eu-events-laco-deczi-2026-12-27-1200",
+    "title": "Laco Deczi",
+    "category": "Concerts",
+    "district": "Prague",
+    "venue": "Jazz Dock",
+    "date": "2026-12-27T12:00:00",
+    "price": null,
+    "popularity": 59,
+    "english": true,
+    "color": "#9e3f4f",
+    "tags": [
+      "Live Music & Gigs",
+      "Prague.eu"
+    ],
+    "description": "Live Music & Gigs listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu concerts",
+    "sourceUrl": "https://prague.eu/en/akce/laco-deczi/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/06/10114517/Laco_Deczi_10-1-e1778838591717.webp"
   },
   {
     "id": "prague-eu-events-images-of-love-2026-12-27-1200",
@@ -3612,6 +3235,26 @@ window.EVENTS = [
     "source": "Prague.eu events + Prague.eu concerts",
     "sourceUrl": "https://prague.eu/en/akce/concerts-in-the-mirror-chapel/",
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/13061754/nkcr-vyber-klementinum-1-1280.jpg"
+  },
+  {
+    "id": "prague-eu-events-christmas-classic-spectacular-in-mirror-chapel-2026-12-27-1200",
+    "title": "Christmas Classic Spectacular in Mirror Chapel",
+    "category": "Concerts",
+    "district": "Prague",
+    "venue": "Mirror Chapel of the Klementinum",
+    "date": "2026-12-27T12:00:00",
+    "price": null,
+    "popularity": 81,
+    "english": true,
+    "color": "#9e3f4f",
+    "tags": [
+      "Classical Music",
+      "Prague.eu"
+    ],
+    "description": "Classical Music listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu concerts",
+    "sourceUrl": "https://prague.eu/en/akce/christmas-classic-spectacular-in-mirror-chapel/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/06/27144808/zrkaple-web-2.jpg"
   },
   {
     "id": "prague-eu-events-infinite-frontiers-2026-12-27-1200",
@@ -4454,6 +4097,26 @@ window.EVENTS = [
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/12/11133350/a8d14540-3665-4617-9346-e037c322ef9b.webp"
   },
   {
+    "id": "prague-eu-events-antologia-2026-12-27-1200",
+    "title": "Antología",
+    "category": "Theatre",
+    "district": "Prague",
+    "venue": "Black Light Theatre Srnec",
+    "date": "2026-12-27T12:00:00",
+    "price": null,
+    "popularity": 85,
+    "english": true,
+    "color": "#c8941d",
+    "tags": [
+      "Black Light & Shadow Theatre",
+      "Prague.eu"
+    ],
+    "description": "Black Light & Shadow Theatre listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu performing arts",
+    "sourceUrl": "https://prague.eu/en/akce/antologia/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/20124109/485279798_1275791080659825_8091611875656143217_n.jpg"
+  },
+  {
     "id": "prague-eu-events-nativity-scene-exhibition-2026-2026-12-27-1200",
     "title": "Nativity Scene Exhibition 2026",
     "category": "Exhibitions",
@@ -5072,6 +4735,25 @@ window.EVENTS = [
     "source": "Ticketmaster",
     "sourceUrl": "https://www.ticketmaster.cz/event/kingdom-of-the-dinosaurs-vstupenky/1346504191",
     "imageUrl": "https://s1.ticketm.net/dam/a/b0d/ced1c170-88d5-46aa-82a7-fd4a9c507b0d_SOURCE"
+  },
+  {
+    "id": "goout-prague-events-famous-organ-concerts-2026-12-27-1800",
+    "title": "Famous Organ Concerts",
+    "category": "GoOut",
+    "district": "Prague",
+    "venue": "Church of St. Francis of Assisi",
+    "date": "2026-12-27T18:00:00",
+    "price": null,
+    "popularity": 83,
+    "english": true,
+    "color": "#4b7b8a",
+    "tags": [
+      "GoOut"
+    ],
+    "description": "*Famous Organ Concerts* will take place during the 32nd concert season, featuring titles such as *Ave Maria* and other famous arias by Mozart, Bach, Dvořák, Händel, Schubert, Seger, Gounod, Franck or Vivaldi. An evening in the baroque inter",
+    "source": "GoOut Prague events",
+    "sourceUrl": "https://goout.net/en/famous-organ-concerts/szshcey/",
+    "imageUrl": "https://goout.net/i/108/1089457-383.jpg"
   },
   {
     "id": "o2-arena-events-drupi-2026-12-27-2000",
@@ -6217,6 +5899,26 @@ window.EVENTS = [
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/12/11133350/a8d14540-3665-4617-9346-e037c322ef9b.webp"
   },
   {
+    "id": "prague-eu-events-story-of-wow-2026-12-28-1200",
+    "title": "Story of WOW",
+    "category": "Theatre",
+    "district": "Prague",
+    "venue": "Wow Black Light Theatre",
+    "date": "2026-12-28T12:00:00",
+    "price": null,
+    "popularity": 92,
+    "english": true,
+    "color": "#4b7b8a",
+    "tags": [
+      "Black Light & Shadow Theatre",
+      "Prague.eu"
+    ],
+    "description": "Black Light & Shadow Theatre listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu performing arts",
+    "sourceUrl": "https://prague.eu/en/akce/story-of-wow/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/13060440/hero.jpg"
+  },
+  {
     "id": "prague-eu-events-nativity-scene-exhibition-2026-2026-12-28-1200",
     "title": "Nativity Scene Exhibition 2026",
     "category": "Exhibitions",
@@ -6804,9 +6506,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2026-12-28T12:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -6868,9 +6570,9 @@ window.EVENTS = [
     "venue": "BACKSTAGE RESTAURANT u O2 areny",
     "date": "2026-12-28T18:00:00",
     "price": null,
-    "popularity": 72,
+    "popularity": 93,
     "english": true,
-    "color": "#7246a8",
+    "color": "#344b77",
     "tags": [
       "Ticketmaster",
       "Hockey"
@@ -6888,9 +6590,9 @@ window.EVENTS = [
     "venue": "O2 arena",
     "date": "2026-12-28T18:00:00",
     "price": null,
-    "popularity": 78,
+    "popularity": 75,
     "english": true,
-    "color": "#007f7a",
+    "color": "#33794c",
     "tags": [
       "Ticketmaster",
       "Hockey"
@@ -6961,6 +6663,26 @@ window.EVENTS = [
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/27112323/Frank-Sinatra-Friends-1.jpg"
   },
   {
+    "id": "prague-eu-events-images-of-love-2026-12-29-1200",
+    "title": "Images of love",
+    "category": "Theatre",
+    "district": "Prague",
+    "venue": "HILT black light theatre Prague",
+    "date": "2026-12-29T12:00:00",
+    "price": null,
+    "popularity": 87,
+    "english": true,
+    "color": "#344b77",
+    "tags": [
+      "Black Light & Shadow Theatre",
+      "Prague.eu"
+    ],
+    "description": "Black Light & Shadow Theatre listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu performing arts",
+    "sourceUrl": "https://prague.eu/en/akce/image-of-love/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/09/04134310/1x1-Black-Light-Theatre-HILT-images-OF-love-DUO-HEART-1.jpg"
+  },
+  {
     "id": "prague-eu-events-the-story-of-the-astronomical-clock-2026-12-29-1200",
     "title": "The Story of the Astronomical Clock",
     "category": "Theatre",
@@ -6999,6 +6721,26 @@ window.EVENTS = [
     "source": "Prague.eu events + Prague.eu concerts",
     "sourceUrl": "https://prague.eu/en/akce/jazz-caravan/",
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/26125345/adam-tvrdy-gibson-es-banner-1-e1769428695224.jpg"
+  },
+  {
+    "id": "prague-eu-events-the-best-of-image-2026-12-29-1200",
+    "title": "The Best of Image",
+    "category": "Theatre",
+    "district": "Prague",
+    "venue": "Image Theatre",
+    "date": "2026-12-29T12:00:00",
+    "price": null,
+    "popularity": 53,
+    "english": true,
+    "color": "#33794c",
+    "tags": [
+      "Black Light & Shadow Theatre",
+      "Prague.eu"
+    ],
+    "description": "Black Light & Shadow Theatre listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu performing arts",
+    "sourceUrl": "https://prague.eu/en/akce/the-best-of-image/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/13060459/71b-kolo-e2-35-.jpg"
   },
   {
     "id": "prague-eu-events-another-round-chlast-2026-12-29-1200",
@@ -7128,9 +6870,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2026-12-29T12:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -7171,9 +6913,9 @@ window.EVENTS = [
     "venue": "O2 arena",
     "date": "2026-12-29T18:00:00",
     "price": null,
-    "popularity": 78,
+    "popularity": 75,
     "english": true,
-    "color": "#007f7a",
+    "color": "#33794c",
     "tags": [
       "Ticketmaster",
       "Martial Arts"
@@ -7262,6 +7004,26 @@ window.EVENTS = [
     "source": "Prague.eu events + Prague.eu performing arts",
     "sourceUrl": "https://prague.eu/en/akce/the-story-of-the-astronomical-clock/",
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/10/27120412/petr_neubert_orloj-promo-15.jpg"
+  },
+  {
+    "id": "prague-eu-events-the-nutcracker-louskacek-2026-12-30-1200",
+    "title": "The Nutcracker (Louskáček)",
+    "category": "Theatre",
+    "district": "Prague",
+    "venue": "Broadway Theatre",
+    "date": "2026-12-30T12:00:00",
+    "price": null,
+    "popularity": 69,
+    "english": true,
+    "color": "#9e3f4f",
+    "tags": [
+      "Ballet",
+      "Prague.eu"
+    ],
+    "description": "Ballet listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu performing arts",
+    "sourceUrl": "https://prague.eu/en/akce/the-nutcracker-louskacek/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/10125752/VeniceAI_HExvqlH.png"
   },
   {
     "id": "prague-eu-events-abrakadabra-2026-12-30-1200",
@@ -7570,9 +7332,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2026-12-31T12:00:00",
     "price": null,
-    "popularity": 81,
+    "popularity": 78,
     "english": true,
-    "color": "#9e3f4f",
+    "color": "#007f7a",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -7631,9 +7393,9 @@ window.EVENTS = [
     "venue": "O2 arena",
     "date": "2026-12-31T14:00:00",
     "price": null,
-    "popularity": 75,
+    "popularity": 72,
     "english": true,
-    "color": "#33794c",
+    "color": "#7246a8",
     "tags": [
       "Ticketmaster",
       "Comedy"
@@ -7831,9 +7593,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-01T12:00:00",
     "price": null,
-    "popularity": 81,
+    "popularity": 78,
     "english": true,
-    "color": "#9e3f4f",
+    "color": "#007f7a",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -8031,9 +7793,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-02T12:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -8144,6 +7906,26 @@ window.EVENTS = [
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/13053522/1641990183-kraska-a-zvire-foto-petr-neubert-10.jpg"
   },
   {
+    "id": "prague-eu-events-la-boheme-2027-01-03-1200",
+    "title": "La bohème",
+    "category": "Concerts",
+    "district": "Prague",
+    "venue": "State Opera",
+    "date": "2027-01-03T12:00:00",
+    "price": null,
+    "popularity": 91,
+    "english": true,
+    "color": "#344b77",
+    "tags": [
+      "Opera",
+      "Prague.eu"
+    ],
+    "description": "Opera listed by Prague.eu performing arts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu performing arts",
+    "sourceUrl": "https://prague.eu/en/akce/la-boheme/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/08135141/1730467446-bohema-la-boheme-img_5563.jpg"
+  },
+  {
     "id": "Z698xZu0Z16vq7f48a",
     "title": "Kingdom of the Dinosaurs",
     "category": "Festivals",
@@ -8151,9 +7933,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-03T12:00:00",
     "price": null,
-    "popularity": 90,
+    "popularity": 87,
     "english": true,
-    "color": "#d63f2e",
+    "color": "#4b7b8a",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -8212,9 +7994,9 @@ window.EVENTS = [
     "venue": "BACKSTAGE RESTAURANT u O2 areny",
     "date": "2027-01-03T16:00:00",
     "price": null,
-    "popularity": 78,
+    "popularity": 75,
     "english": true,
-    "color": "#007f7a",
+    "color": "#33794c",
     "tags": [
       "Ticketmaster",
       "Hockey"
@@ -8312,9 +8094,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-04T12:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -8505,6 +8287,26 @@ window.EVENTS = [
     "imageUrl": "https://s1.ticketm.net/dam/c/cf0/e3e32db3-adac-486f-b78d-7c8857f8bcf0_106191_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
+    "id": "prague-eu-events-bass-clef-company-2027-01-06-1200",
+    "title": "Bass Clef Company",
+    "category": "Concerts",
+    "district": "Prague",
+    "venue": "Jazz Republic",
+    "date": "2027-01-06T12:00:00",
+    "price": null,
+    "popularity": 87,
+    "english": true,
+    "color": "#c8941d",
+    "tags": [
+      "Live Music & Gigs",
+      "Prague.eu"
+    ],
+    "description": "Live Music & Gigs listed by Prague.eu concerts. Open the source page for tickets, exact venue details, and current availability.",
+    "source": "Prague.eu events + Prague.eu concerts",
+    "sourceUrl": "https://prague.eu/en/akce/bass-clef-company/",
+    "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/29090438/vit_svec__bass_clef_company___leader_-2a.jpg"
+  },
+  {
     "id": "prague-eu-events-three-kings-procession-2027-01-06-1200",
     "title": "Three Kings Procession",
     "category": "Festivals",
@@ -8592,9 +8394,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-06T12:00:00",
     "price": null,
-    "popularity": 87,
+    "popularity": 84,
     "english": true,
-    "color": "#4b7b8a",
+    "color": "#c8941d",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -8612,9 +8414,9 @@ window.EVENTS = [
     "venue": "Lucerna - Velký sál",
     "date": "2027-01-06T19:00:00",
     "price": null,
-    "popularity": 84,
+    "popularity": 81,
     "english": true,
-    "color": "#c8941d",
+    "color": "#9e3f4f",
     "tags": [
       "Ticketmaster",
       "Dance"
@@ -8712,9 +8514,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-07T12:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -8832,9 +8634,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-08T12:00:00",
     "price": null,
-    "popularity": 84,
+    "popularity": 81,
     "english": true,
-    "color": "#c8941d",
+    "color": "#9e3f4f",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -8893,9 +8695,9 @@ window.EVENTS = [
     "venue": "BACKSTAGE RESTAURANT u O2 areny",
     "date": "2027-01-08T18:30:00",
     "price": null,
-    "popularity": 87,
+    "popularity": 84,
     "english": true,
-    "color": "#4b7b8a",
+    "color": "#c8941d",
     "tags": [
       "Ticketmaster",
       "Hockey"
@@ -8913,9 +8715,9 @@ window.EVENTS = [
     "venue": "Lucerna - Velký sál",
     "date": "2027-01-08T19:00:00",
     "price": null,
-    "popularity": 84,
+    "popularity": 81,
     "english": true,
-    "color": "#c8941d",
+    "color": "#9e3f4f",
     "tags": [
       "Ticketmaster",
       "Dance"
@@ -9173,9 +8975,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-10T12:00:00",
     "price": null,
-    "popularity": 75,
+    "popularity": 72,
     "english": true,
-    "color": "#33794c",
+    "color": "#7246a8",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -9193,9 +8995,9 @@ window.EVENTS = [
     "venue": "Lucerna - Velký sál",
     "date": "2027-01-10T19:00:00",
     "price": null,
-    "popularity": 90,
+    "popularity": 87,
     "english": true,
-    "color": "#d63f2e",
+    "color": "#4b7b8a",
     "tags": [
       "Ticketmaster",
       "Dance"
@@ -9294,9 +9096,9 @@ window.EVENTS = [
     "venue": "Lucerna - Velký sál",
     "date": "2027-01-11T18:45:00",
     "price": null,
-    "popularity": 75,
+    "popularity": 72,
     "english": true,
-    "color": "#33794c",
+    "color": "#7246a8",
     "tags": [
       "Ticketmaster",
       "Dance"
@@ -9314,9 +9116,9 @@ window.EVENTS = [
     "venue": "Forum Karlín",
     "date": "2027-01-11T20:00:00",
     "price": null,
-    "popularity": 84,
+    "popularity": 81,
     "english": true,
-    "color": "#c8941d",
+    "color": "#9e3f4f",
     "tags": [
       "Ticketmaster",
       "Rock"
@@ -9514,9 +9316,9 @@ window.EVENTS = [
     "venue": "Lucerna - Velký sál",
     "date": "2027-01-13T19:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Dance"
@@ -9674,9 +9476,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-14T12:00:00",
     "price": null,
-    "popularity": 84,
+    "popularity": 81,
     "english": true,
-    "color": "#c8941d",
+    "color": "#9e3f4f",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -9794,9 +9596,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-15T12:00:00",
     "price": null,
-    "popularity": 87,
+    "popularity": 84,
     "english": true,
-    "color": "#4b7b8a",
+    "color": "#c8941d",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -9875,9 +9677,9 @@ window.EVENTS = [
     "venue": "Lucerna - Velký sál",
     "date": "2027-01-15T19:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Dance"
@@ -10015,9 +9817,9 @@ window.EVENTS = [
     "venue": "O2 universum",
     "date": "2027-01-16T12:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Food & Drink"
@@ -10035,9 +9837,9 @@ window.EVENTS = [
     "venue": "PVA EXPO Praha",
     "date": "2027-01-16T12:00:00",
     "price": null,
-    "popularity": 72,
+    "popularity": 93,
     "english": true,
-    "color": "#7246a8",
+    "color": "#344b77",
     "tags": [
       "Ticketmaster",
       "Fairs & Festivals"
@@ -10055,9 +9857,9 @@ window.EVENTS = [
     "venue": "O2 universum",
     "date": "2027-01-16T12:00:00",
     "price": null,
-    "popularity": 75,
+    "popularity": 72,
     "english": true,
-    "color": "#33794c",
+    "color": "#7246a8",
     "tags": [
       "Ticketmaster",
       "Food & Drink"
@@ -10158,9 +9960,9 @@ window.EVENTS = [
     "venue": "O2 universum",
     "date": "2027-01-17T12:00:00",
     "price": null,
-    "popularity": 72,
+    "popularity": 93,
     "english": true,
-    "color": "#7246a8",
+    "color": "#344b77",
     "tags": [
       "Ticketmaster",
       "Food & Drink"
@@ -10281,9 +10083,9 @@ window.EVENTS = [
     "venue": "Lucerna - Velký sál",
     "date": "2027-01-18T18:30:00",
     "price": null,
-    "popularity": 72,
+    "popularity": 93,
     "english": true,
-    "color": "#7246a8",
+    "color": "#344b77",
     "tags": [
       "Ticketmaster",
       "Dance"
@@ -10642,9 +10444,9 @@ window.EVENTS = [
     "venue": "BACKSTAGE RESTAURANT u O2 areny",
     "date": "2027-01-22T18:30:00",
     "price": null,
-    "popularity": 75,
+    "popularity": 72,
     "english": true,
-    "color": "#33794c",
+    "color": "#7246a8",
     "tags": [
       "Ticketmaster",
       "Hockey"
@@ -10685,9 +10487,9 @@ window.EVENTS = [
     "venue": "O2 universum",
     "date": "2027-01-22T19:00:00",
     "price": null,
-    "popularity": 90,
+    "popularity": 87,
     "english": true,
-    "color": "#d63f2e",
+    "color": "#4b7b8a",
     "tags": [
       "Ticketmaster",
       "Rock"
@@ -10705,9 +10507,9 @@ window.EVENTS = [
     "venue": "Lucerna - Velký sál",
     "date": "2027-01-22T19:00:00",
     "price": null,
-    "popularity": 75,
+    "popularity": 72,
     "english": true,
-    "color": "#33794c",
+    "color": "#7246a8",
     "tags": [
       "Ticketmaster",
       "Dance"
@@ -10828,9 +10630,9 @@ window.EVENTS = [
     "venue": "O2 universum",
     "date": "2027-01-23T19:00:00",
     "price": null,
-    "popularity": 93,
+    "popularity": 90,
     "english": true,
-    "color": "#344b77",
+    "color": "#d63f2e",
     "tags": [
       "Ticketmaster",
       "Rock"
@@ -10899,5 +10701,45 @@ window.EVENTS = [
     "source": "Prague.eu events + Prague.eu performing arts",
     "sourceUrl": "https://prague.eu/en/akce/fararuv-konec/",
     "imageUrl": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/09/23104435/1764151392-fararuv-konec_foto-martin-spelda-31.webp"
+  },
+  {
+    "id": "Z698xZu0Z1kONAP_y",
+    "title": "Ingested, Psycroptic, Netherwalker, Tracheotomy",
+    "category": "Concerts",
+    "district": "Praha 5",
+    "venue": "Futurum Music Bar",
+    "date": "2027-01-24T18:00:00",
+    "price": null,
+    "popularity": 75,
+    "english": true,
+    "color": "#33794c",
+    "tags": [
+      "Ticketmaster",
+      "Rock"
+    ],
+    "description": "Uplatňuje se transakční poplatek ve výši 30 Kč. Dvacet let na scéně, nula kompromisů. Britští králové brutality INGESTED míří 24. 1. 2027 do Futura v rámci 20th Anniversary Tour. Kromě nové desky Denigration s sebou přivezou technickou elit",
+    "source": "Ticketmaster",
+    "sourceUrl": "https://www.ticketmaster.cz/event/ingested-psycroptic-netherwalker-tracheotomy-vstupenky/823165679",
+    "imageUrl": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
+    "id": "Z698xZu0Z16vAput7F",
+    "title": "Maturitní ples Křesťanské gymnázium Kozinova",
+    "category": "Theatre",
+    "district": "Praha 1",
+    "venue": "Lucerna - Velký sál",
+    "date": "2027-01-24T19:00:00",
+    "price": null,
+    "popularity": 72,
+    "english": true,
+    "color": "#7246a8",
+    "tags": [
+      "Ticketmaster",
+      "Dance"
+    ],
+    "description": "Event listed by Ticketmaster. Open the source page for tickets, prices, and current availability.",
+    "source": "Ticketmaster",
+    "sourceUrl": "https://www.ticketmaster.cz/event/maturitni-ples-krestanske-gymnazium-kozinova-vstupenky/1156369108",
+    "imageUrl": "https://s1.ticketm.net/dam/c/cf0/e3e32db3-adac-486f-b78d-7c8857f8bcf0_106191_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   }
 ];
